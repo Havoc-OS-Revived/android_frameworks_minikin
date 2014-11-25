@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "df7199c8_3c9f9dc1",
+        "filename": "libs/minikin/FontCollection.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 67,
+      "author": {
+        "id": 1010056
+      },
+      "writtenOn": "2014-11-25T04:28:12Z",
+      "side": 1,
+      "message": "Raph can let us know if they actually intended to check the results of these operations. It is possible that this is actually uncovering a real bug.",
+      "revId": "39f12f54c9ad9ffc2bfe21a5518ce8a83b513fab",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
