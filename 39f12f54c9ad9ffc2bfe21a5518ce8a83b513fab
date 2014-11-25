@@ -16,6 +16,24 @@
       "revId": "39f12f54c9ad9ffc2bfe21a5518ce8a83b513fab",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "1fcc1153_14287aac",
+        "filename": "libs/minikin/FontCollection.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 67,
+      "author": {
+        "id": 1041833
+      },
+      "writtenOn": "2014-11-25T04:30:46Z",
+      "side": 1,
+      "message": "Yes, please. There was no error path around this, that\u0027s why it\u0027s simply removed. If this is not the semantics you intended, put a -2 on.",
+      "parentUuid": "df7199c8_3c9f9dc1",
+      "revId": "39f12f54c9ad9ffc2bfe21a5518ce8a83b513fab",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
