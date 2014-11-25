@@ -45,4 +45,6 @@ LOCAL_SHARED_LIBRARIES := \
     libicuuc \
     libutils
 
+LOCAL_CFLAGS += -Werror
+
 include $(BUILD_SHARED_LIBRARY)
