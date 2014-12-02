@@ -34,6 +34,24 @@
       "revId": "39f12f54c9ad9ffc2bfe21a5518ce8a83b513fab",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "dfb999d9_bc51ada3",
+        "filename": "libs/minikin/FontCollection.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 67,
+      "author": {
+        "id": 1015625
+      },
+      "writtenOn": "2014-12-02T20:27:44Z",
+      "side": 1,
+      "message": "A font missing a cmap table would be very broken and extremely unusual, but is something that could happen. That\u0027d be a native crash, which is not great - probably the best outcome would be an exception, but a null font would also be ok.\n\nI think the best thing to do here is do the ok test before the insertion into the mInstances vector (ie before the RefLocked).\n\nThe second ok test is not needed, as the chance of it failing if the first succeeds is miniscule.",
+      "parentUuid": "1fcc1153_14287aac",
+      "revId": "39f12f54c9ad9ffc2bfe21a5518ce8a83b513fab",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
