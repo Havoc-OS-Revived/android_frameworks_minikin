@@ -319,6 +319,11 @@ void LineBreaker::addCandidate(Candidate cand) {
     if (cand.penalty <= mBestScore) {
         mBestBreak = candIndex;
         mBestScore = cand.penalty;
+
+        if (mStrategy == kBreakStrategy_Greedy && mBestBreak > 0
+                && mCandidates[mBestBreak].postBreak - mPreBreak > currentLineWidth()) {
+            mBestScore = mCandidates[--mBestBreak].penalty;
+        }
     }
 }
 
@@ -345,6 +350,10 @@ void LineBreaker::computeBreaksGreedy() {
     // All breaks but the last have been added in addCandidate already.
     size_t nCand = mCandidates.size();
     if (nCand == 1 || mLastBreak != nCand - 1) {
+        if (mStrategy == kBreakStrategy_Greedy && nCand >= 2
+                && mCandidates[nCand - 1].postBreak - mPreBreak > currentLineWidth()) {
+            pushBreak(mCandidates[nCand - 2].offset, mCandidates[nCand - 2].postBreak - mPreBreak, 0);
+        }
         pushBreak(mCandidates[nCand - 1].offset, mCandidates[nCand - 1].postBreak - mPreBreak, 0);
         // don't need to update mBestScore, because we're done
 #if VERBOSE_DEBUG
