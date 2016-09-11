@@ -25,6 +25,8 @@
 #include <string>
 #include <vector>
 
+#include <android-base/macros.h>
+
 #include <utils/JenkinsHash.h>
 #include <utils/LruCache.h>
 #include <utils/Singleton.h>

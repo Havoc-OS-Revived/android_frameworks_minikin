@@ -58,6 +58,7 @@ minikin_c_includes := \
 
 minikin_shared_libraries := \
     libharfbuzz_ng \
+    libbase \
     libft2 \
     liblog \
     libz \
