@@ -16,14 +16,14 @@
 
 #define LOG_TAG "Minikin"
 
-#include "FontLanguageListCache.h"
-
-#include <cutils/log.h>
 #include <unicode/uloc.h>
 #include <unordered_set>
 
-#include "MinikinInternal.h"
 #include "FontLanguage.h"
+#include "FontLanguageListCache.h"
+#include "MinikinInternal.h"
+
+#include <android/log.h>
 
 namespace android {
 
