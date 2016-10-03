@@ -16,6 +16,24 @@
       "revId": "f1e80ccb82e4b7d538d9d72860c1c8f02101938a",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "228f553f_4e5473cb",
+        "filename": "libs/minikin/FontLanguageListCache.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 26,
+      "author": {
+        "id": 1032276
+      },
+      "writtenOn": "2016-10-03T21:10:19Z",
+      "side": 1,
+      "message": "No because of a subtlety in dealing with \u0027interface\u0027 headers.\n\nI still did it wrong, so will respin:\n\n[TL;DR]\n\nAndroid header include standard AFAIK:\n\n- system header group sorted; may optionally sort system headers and C++ headers separately.\n- local includes that define the interface (and that could possibly override Android systemy thingies like LOG_TAG and LOGE for example). These can be ahead of the sorted system header group especially if it matches the name of the implementation file.\n- Android system headers.\n- Local headers.\n\nI should have done this like:\n\n#include \"FontLanguageListCache.h\" (interface definition for FontLanguageListCache.cpp)\n\n#include \u003cunicode/uloc.h\u003e (system headers)\n#include \u003cunordered_set\u003e\n\n#include \u003candroid/log.h\u003e (Android headers)\n\n#include \"FontLanguage.h\" (local headers, sorted order)\n#include \"MinikinInternal.h\"",
+      "parentUuid": "62d30d1e_f43a601d",
+      "revId": "f1e80ccb82e4b7d538d9d72860c1c8f02101938a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
