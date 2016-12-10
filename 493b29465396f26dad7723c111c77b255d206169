@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "7a3d7fbc_baae0ec9",
+        "filename": "tests/Android.mk",
+        "patchSetId": 1
+      },
+      "lineNbr": 44,
+      "author": {
+        "id": 1002751
+      },
+      "writtenOn": "2016-12-10T01:29:44Z",
+      "side": 1,
+      "message": "If I understand the gratuitous number of variable substitutions in the original, these were installing to /data/nativettest/minikin_tests/data/*",
+      "range": {
+        "startLine": 44,
+        "startChar": 59,
+        "endLine": 44,
+        "endChar": 63
+      },
+      "revId": "493b29465396f26dad7723c111c77b255d206169",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
