@@ -1,0 +1,8 @@
+Presubmit-Verified+1: Treehugger Robot <treehugger-gerrit@google.com>
+Verified+1: Richard Uhler <ruhler@google.com>
+Code-Review+2: Michal Karpinski <mkarpinski@google.com>
+Submitted-by: Richard Uhler <ruhler@google.com>
+Submitted-at: Fri, 24 Feb 2017 14:35:14 +0000
+Reviewed-on: https://android-review.googlesource.com/343048
+Project: platform/frameworks/minikin
+Branch: refs/heads/master
