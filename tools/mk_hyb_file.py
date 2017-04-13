@@ -283,8 +283,12 @@ def load_chr(fn):
         for i, l in enumerate(f):
             l = l.strip()
             if len(l) > 2:
-                # lowercase maps to multi-character uppercase sequence, ignore uppercase for now
-                l = l[:1]
+                if l == u'\u00dfSS':
+                    # replace with lowercasing from capital letter sharp s
+                    l = u'\u00df\u1e9e'
+                else:
+                    # lowercase maps to multi-character uppercase sequence, ignore uppercase for now
+                    l = l[:1]
             else:
                 assert len(l) == 2, 'expected 2 chars in chr'
             for c in l:
@@ -419,6 +423,9 @@ def verify_file_sorted(lines, fn):
     file_lines = [l.strip() for l in io.open(fn, encoding='UTF-8')]
     line_set = set(lines)
     file_set = set(file_lines)
+    if u'\u00dfSS' in file_set:
+        # ignore difference of double capital letter s and capital letter sharp s
+        file_set.symmetric_difference_update([u'\u00dfSS', u'\u00df\u1e9e'])
     if line_set == file_set:
         return True
     for line in line_set - file_set:
