@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "4dc88cbc_81c8aa5b",
+        "filename": "libs/minikin/Android.bp",
+        "patchSetId": 1
+      },
+      "lineNbr": 84,
+      "author": {
+        "id": 1074628
+      },
+      "writtenOn": "2017-04-19T21:56:38Z",
+      "side": 1,
+      "message": "This was commented out",
+      "range": {
+        "startLine": 84,
+        "startChar": 12,
+        "endLine": 84,
+        "endChar": 40
+      },
+      "revId": "6e4b259d41ff9762833e728d18513f6c95838668",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "f5b3b983_9c9f09c3",
+        "filename": "libs/minikin/emoji-data.txt",
+        "patchSetId": 1
+      },
+      "lineNbr": 1,
+      "author": {
+        "id": 1074628
+      },
+      "writtenOn": "2017-04-19T21:56:38Z",
+      "side": 1,
+      "message": "Should this be a filegroup instead?",
+      "range": {
+        "startLine": 1,
+        "startChar": 0,
+        "endLine": 1,
+        "endChar": 43
+      },
+      "revId": "6e4b259d41ff9762833e728d18513f6c95838668",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
