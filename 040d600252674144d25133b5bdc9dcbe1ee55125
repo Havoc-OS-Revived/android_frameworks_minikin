@@ -22,6 +22,30 @@
       "revId": "040d600252674144d25133b5bdc9dcbe1ee55125",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "d50d057f_571091fb",
+        "filename": "libs/minikin/Android.bp",
+        "patchSetId": 2
+      },
+      "lineNbr": 58,
+      "author": {
+        "id": 1002751
+      },
+      "writtenOn": "2017-04-25T00:10:27Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "c212207a_7eb2be78",
+      "range": {
+        "startLine": 58,
+        "startChar": 0,
+        "endLine": 58,
+        "endChar": 74
+      },
+      "revId": "040d600252674144d25133b5bdc9dcbe1ee55125",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
