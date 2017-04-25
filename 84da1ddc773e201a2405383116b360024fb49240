@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "97655650_3b4d1f66",
+        "filename": "tools/mk_hyb_file.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 288,
+      "author": {
+        "id": 1017748
+      },
+      "writtenOn": "2017-04-25T19:57:16Z",
+      "side": 1,
+      "message": "Please make these two strings constants (you are also using them in verify_file_sorted). Also use uppercase hex digits for Unicode characters (\\u00DF etc).",
+      "range": {
+        "startLine": 286,
+        "startChar": 0,
+        "endLine": 288,
+        "endChar": 39
+      },
+      "revId": "84da1ddc773e201a2405383116b360024fb49240",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
