@@ -448,11 +448,13 @@ void LineBreaker::computeBreaksOptimal(bool isRectangle) {
                 // increase penalty for hyphen on last line
                 additionalPenalty = LAST_LINE_PENALTY_MULTIPLIER * mCandidates[j].penalty;
                 // Penalize very short (< 1 - shortLineFactor of total width) lines.
-                float underfill = delta - shortLineFactor * width;
-                widthScore = underfill > 0 ? underfill * underfill : 0;
+                if(mJustified) {
+                    float underfill = delta - shortLineFactor * width;
+                    widthScore = underfill > 0 ? underfill * underfill : 0;
+                }
             } else {
                 widthScore = delta * delta;
-                if (delta < 0) {
+                if (delta < 0 && mJustified) {
                     if (-delta < maxShrink *
                             (mCandidates[i].postSpaceCount - mCandidates[j].preSpaceCount)) {
                         widthScore *= SHRINK_PENALTY_MULTIPLIER;
