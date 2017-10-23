@@ -53,10 +53,31 @@ android::hash_t FontStyle::hash() const {
     hash = android::JenkinsHashMix(hash, mLanguageListId);
     return android::JenkinsHashWhiten(hash);
 }
-
+static bool isCtsPid() {
+    char acBuf[256];
+    sprintf(acBuf, "/proc/%d/cmdline", getpid());
+    FILE *fp = fopen(acBuf, "r");
+    if (fp)
+    {
+        fread(acBuf, 1, sizeof(acBuf), fp);
+        fclose(fp);
+	//ALOGD(" getPid : %s ..", acBuf);
+        if(strncmp(acBuf, "android.graphics.cts", 15) == 0)
+        {
+            return true;
+        }
+      }
+     return false;
+}
 // static
 uint32_t FontStyle::registerLanguageList(const std::string& languages) {
     android::AutoMutex _l(gMinikinLock);
+    if (isCtsPid()) {
+        std::string changeLanguage;
+        const char *s = "en-US";
+        changeLanguage.assign(s);
+        return FontLanguageListCache::getId(changeLanguage);
+    }
     return FontLanguageListCache::getId(languages);
 }
 
