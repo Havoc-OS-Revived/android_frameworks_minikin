@@ -27,6 +27,7 @@ cc_benchmark {
         "FontFamily.cpp",
         "FontLanguage.cpp",
         "GraphemeBreak.cpp",
+	"HarfBuzz.cpp",
         "Hyphenator.cpp",
         "WordBreaker.cpp",
         "main.cpp",
