@@ -1,0 +1,9 @@
+Autosubmit+1: vichang <vichang@google.com>
+Code-Review+2: Seigo Nonaka <nona@google.com>
+Verified+1: vichang <vichang@google.com>
+Presubmit-Verified+1: Treehugger Robot <treehugger-gerrit@google.com>
+Submitted-by: Treehugger Robot <treehugger-gerrit@google.com>
+Submitted-at: Thu, 11 Oct 2018 16:23:10 +0000
+Reviewed-on: https://android-review.googlesource.com/785883
+Project: platform/frameworks/minikin
+Branch: refs/heads/master
