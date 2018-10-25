@@ -32,7 +32,9 @@ cc_test {
     shared_libs: [
         "libft2",
         "libharfbuzz_ng",
+        "libicu_androidshim",
         "libicuuc",
+        "libicui18n",
         "liblog",
         "libutils",
         "libz",
@@ -71,4 +73,11 @@ cc_test {
         "-Wall",
         "-Wextra",
     ],
+    target: {
+        android: {
+            cflags: [
+                "-DANDROID_LINK_SHARED_ICU4C",
+            ],
+        },
+    },
 }
