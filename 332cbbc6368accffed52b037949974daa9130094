@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "848073a8_a5c44e45",
+        "filename": "libs/minikin/GreedyLineBreaker.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 341,
+      "author": {
+        "id": 1062848
+      },
+      "writtenOn": "2018-12-06T12:46:31Z",
+      "side": 1,
+      "message": "(i + 1) may exceed the vector boundary.",
+      "range": {
+        "startLine": 341,
+        "startChar": 47,
+        "endLine": 341,
+        "endChar": 74
+      },
+      "revId": "332cbbc6368accffed52b037949974daa9130094",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "daf10c36_403c9456",
+        "filename": "libs/minikin/GreedyLineBreaker.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 341,
+      "author": {
+        "id": 1062848
+      },
+      "writtenOn": "2018-12-06T12:46:31Z",
+      "side": 1,
+      "message": "Sorry, I don\u0027t understand why you want to check the next character\u0027s width here.\nCan you elaborate more here. Also please add test case for the reported case.",
+      "range": {
+        "startLine": 341,
+        "startChar": 47,
+        "endLine": 341,
+        "endChar": 78
+      },
+      "revId": "332cbbc6368accffed52b037949974daa9130094",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
