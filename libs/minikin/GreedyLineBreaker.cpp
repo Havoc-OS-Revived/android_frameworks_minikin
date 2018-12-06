@@ -338,7 +338,9 @@ void GreedyLineBreaker::process() {
 
             if ((i + 1) == nextWordBoundaryOffset) {
                 // Only process line break at word boundary.
-                processLineBreak(i + 1, &wordBreaker);
+                if (i + 1 == range.getEnd() || mMeasuredText.widths[i + 1] > 0) {
+                    processLineBreak(i + 1, &wordBreaker);
+                }
                 nextWordBoundaryOffset = wordBreaker.next();
             }
         }
