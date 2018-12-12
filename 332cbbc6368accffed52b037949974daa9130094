@@ -45,6 +45,30 @@
       "revId": "332cbbc6368accffed52b037949974daa9130094",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "e7b3cb7e_433f091a",
+        "filename": "libs/minikin/GreedyLineBreaker.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 341,
+      "author": {
+        "id": 1297098
+      },
+      "writtenOn": "2018-12-12T07:19:06Z",
+      "side": 1,
+      "message": "Refer to OptimalLineBreaker.cpp, in method populateCandidates \n\" if (nextCharOffset \u003d\u003d range.getEnd() || measured.widths[nextCharOffset] \u003e 0) {\"\n\n\nso,here will not exceed the vector boundary.",
+      "parentUuid": "848073a8_a5c44e45",
+      "range": {
+        "startLine": 341,
+        "startChar": 47,
+        "endLine": 341,
+        "endChar": 74
+      },
+      "revId": "332cbbc6368accffed52b037949974daa9130094",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
