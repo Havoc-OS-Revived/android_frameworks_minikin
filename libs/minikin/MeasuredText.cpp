@@ -36,7 +36,7 @@ void MeasuredText::measure(const U16StringPiece& textBuf, bool computeHyphenatio
         const uint32_t runOffset = range.getStart();
         run->getMetrics(textBuf, widths.data() + runOffset, extents.data() + runOffset, piecesOut);
 
-        if (!computeHyphenation || !run->canHyphenate()) {
+        if (!computeHyphenation || !run->canBreak()) {
             continue;
         }
 
