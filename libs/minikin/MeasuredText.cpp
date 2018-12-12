@@ -36,13 +36,13 @@ void MeasuredText::measure(const U16StringPiece& textBuf, bool computeHyphenatio
         const uint32_t runOffset = range.getStart();
         run->getMetrics(textBuf, widths.data() + runOffset, extents.data() + runOffset, piecesOut);
 
-        if (!computeHyphenation || !run->canHyphenate()) {
+        if (!computeHyphenation || !run->canBreak()) {
             continue;
         }
 
         proc.updateLocaleIfNecessary(*run);
         for (uint32_t i = range.getStart(); i < range.getEnd(); ++i) {
-            proc.feedChar(i, textBuf[i], widths[i]);
+            proc.feedChar(i, textBuf[i], widths[i], run->canBreak());
 
             const uint32_t nextCharOffset = i + 1;
             if (nextCharOffset != proc.nextWordBreak) {
