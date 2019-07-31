@@ -2,6 +2,29 @@
   "comments": [
     {
       "key": {
+        "uuid": "ae0191fc_d6f4d65c",
+        "filename": "libs/minikin/LocaleListCache.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 51,
+      "author": {
+        "id": 1047684
+      },
+      "writtenOn": "2019-07-31T16:59:44Z",
+      "side": 1,
+      "message": "The only usage is c_str() and length(). Can you avoid new std::string object here?",
+      "range": {
+        "startLine": 51,
+        "startChar": 16,
+        "endLine": 51,
+        "endChar": 29
+      },
+      "revId": "534ddf4782675c96f9dd9c6c0922e9f24adea2ee",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "9775a5dc_88702962",
         "filename": "libs/minikin/LocaleListCache.cpp",
         "patchSetId": 1
@@ -18,6 +41,29 @@
         "startChar": 4,
         "endLine": 52,
         "endChar": 88
+      },
+      "revId": "534ddf4782675c96f9dd9c6c0922e9f24adea2ee",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "3437c12b_246765b5",
+        "filename": "libs/minikin/LocaleListCache.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 52,
+      "author": {
+        "id": 1047684
+      },
+      "writtenOn": "2019-07-31T16:59:44Z",
+      "side": 1,
+      "message": "Does it log every time toLanguageTag is called? Consider to remove it.",
+      "range": {
+        "startLine": 52,
+        "startChar": 4,
+        "endLine": 52,
+        "endChar": 9
       },
       "revId": "534ddf4782675c96f9dd9c6c0922e9f24adea2ee",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
@@ -65,6 +111,29 @@
     },
     {
       "key": {
+        "uuid": "3b7cf332_7bdd8fc4",
+        "filename": "libs/minikin/LocaleListCache.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 62,
+      "author": {
+        "id": 1047684
+      },
+      "writtenOn": "2019-07-31T16:59:44Z",
+      "side": 1,
+      "message": "Remove this log?",
+      "range": {
+        "startLine": 62,
+        "startChar": 4,
+        "endLine": 62,
+        "endChar": 9
+      },
+      "revId": "534ddf4782675c96f9dd9c6c0922e9f24adea2ee",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "0c8e92b6_46b644e9",
         "filename": "libs/minikin/LocaleListCache.cpp",
         "patchSetId": 1
@@ -105,6 +174,29 @@
     },
     {
       "key": {
+        "uuid": "d6b5a096_c9705f93",
+        "filename": "libs/minikin/LocaleListCache.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 75,
+      "author": {
+        "id": 1047684
+      },
+      "writtenOn": "2019-07-31T16:59:44Z",
+      "side": 1,
+      "message": "remove this log.",
+      "range": {
+        "startLine": 75,
+        "startChar": 4,
+        "endLine": 75,
+        "endChar": 66
+      },
+      "revId": "534ddf4782675c96f9dd9c6c0922e9f24adea2ee",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "39741232_a71304ee",
         "filename": "libs/minikin/LocaleListCache.cpp",
         "patchSetId": 1
@@ -119,6 +211,29 @@
       "range": {
         "startLine": 80,
         "startChar": 4,
+        "endLine": 84,
+        "endChar": 8
+      },
+      "revId": "534ddf4782675c96f9dd9c6c0922e9f24adea2ee",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "695d5423_a7d5aaef",
+        "filename": "libs/minikin/LocaleListCache.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 84,
+      "author": {
+        "id": 1047684
+      },
+      "writtenOn": "2019-07-31T16:59:44Z",
+      "side": 1,
+      "message": "remove dead code.",
+      "range": {
+        "startLine": 79,
+        "startChar": 5,
         "endLine": 84,
         "endChar": 8
       },
@@ -144,6 +259,52 @@
         "startChar": 53,
         "endLine": 85,
         "endChar": 95
+      },
+      "revId": "534ddf4782675c96f9dd9c6c0922e9f24adea2ee",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "57181832_ae296371",
+        "filename": "libs/minikin/LocaleListCache.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 85,
+      "author": {
+        "id": 1047684
+      },
+      "writtenOn": "2019-07-31T16:59:44Z",
+      "side": 1,
+      "message": "I thought you are fixing \"\" and \"_Latn\" case only. When is canonicalized.length() \u003d\u003d 3?",
+      "range": {
+        "startLine": 85,
+        "startChar": 8,
+        "endLine": 85,
+        "endChar": 96
+      },
+      "revId": "534ddf4782675c96f9dd9c6c0922e9f24adea2ee",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "7de8c26b_9ffa1363",
+        "filename": "libs/minikin/LocaleListCache.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 88,
+      "author": {
+        "id": 1047684
+      },
+      "writtenOn": "2019-07-31T16:59:44Z",
+      "side": 1,
+      "message": "My 2nd thought: without knowing the goal of this function, perhaps, you can consider my following code (my C++ code is very rusty) in order to just enough to fix your problem, and you won\u0027t neccessary to call uloc_getScript and uloc_getLanguage. But nona@ may have opinion.\n\n// Preserve \"\" and \"_****\" since uloc_addLikelySubtags changes \"\" to \"en_Latn_US\".\nif (outLength \u003d\u003d 0 || (outLength \u003d\u003d 5 \u0026\u0026 output[0] \u003d\u003d \u0027_\u0027))) {\n    if (output[0] \u003d\u003d \u0027_\u0027) output[0] \u003d \u0027-\u0027; // previously, output[3] \u003d \u0027-\u0027 when outLength \u003d\u003d 3. Looks like a bug.\n    std::string buf \u003d output;\n    outLength \u003d (size_t)snprintf(output, outSize, \"und%s\", buf.c_str());\n    return outLength;\n}",
+      "range": {
+        "startLine": 85,
+        "startChar": 4,
+        "endLine": 88,
+        "endChar": 5
       },
       "revId": "534ddf4782675c96f9dd9c6c0922e9f24adea2ee",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
