@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "bf835224_2c8a3ac3",
+        "filename": "libs/minikin/LocaleListCache.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 51,
+      "author": {
+        "id": 1373934
+      },
+      "writtenOn": "2019-07-31T17:33:45Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "ae0191fc_d6f4d65c",
+      "range": {
+        "startLine": 51,
+        "startChar": 16,
+        "endLine": 51,
+        "endChar": 29
+      },
+      "revId": "534ddf4782675c96f9dd9c6c0922e9f24adea2ee",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "9775a5dc_88702962",
         "filename": "libs/minikin/LocaleListCache.cpp",
         "patchSetId": 1
@@ -71,6 +95,54 @@
     },
     {
       "key": {
+        "uuid": "c43030fa_15c6d552",
+        "filename": "libs/minikin/LocaleListCache.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 52,
+      "author": {
+        "id": 1373934
+      },
+      "writtenOn": "2019-07-31T17:33:45Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "9775a5dc_88702962",
+      "range": {
+        "startLine": 52,
+        "startChar": 4,
+        "endLine": 52,
+        "endChar": 88
+      },
+      "revId": "534ddf4782675c96f9dd9c6c0922e9f24adea2ee",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "03cfa6dd_34c1741c",
+        "filename": "libs/minikin/LocaleListCache.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 52,
+      "author": {
+        "id": 1373934
+      },
+      "writtenOn": "2019-07-31T17:33:45Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "3437c12b_246765b5",
+      "range": {
+        "startLine": 52,
+        "startChar": 4,
+        "endLine": 52,
+        "endChar": 9
+      },
+      "revId": "534ddf4782675c96f9dd9c6c0922e9f24adea2ee",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "752a38ce_a7e09e7e",
         "filename": "libs/minikin/LocaleListCache.cpp",
         "patchSetId": 1
@@ -91,6 +163,30 @@
       "revId": "534ddf4782675c96f9dd9c6c0922e9f24adea2ee",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "2065d762_9c9b1a3b",
+        "filename": "libs/minikin/LocaleListCache.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 55,
+      "author": {
+        "id": 1373934
+      },
+      "writtenOn": "2019-07-31T17:33:45Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "752a38ce_a7e09e7e",
+      "range": {
+        "startLine": 54,
+        "startChar": 4,
+        "endLine": 55,
+        "endChar": 40
+      },
+      "revId": "534ddf4782675c96f9dd9c6c0922e9f24adea2ee",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
@@ -134,6 +230,48 @@
     },
     {
       "key": {
+        "uuid": "8d7d271d_b381237d",
+        "filename": "libs/minikin/LocaleListCache.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 62,
+      "author": {
+        "id": 1373934
+      },
+      "writtenOn": "2019-07-31T17:33:45Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "3b7cf332_7bdd8fc4",
+      "range": {
+        "startLine": 62,
+        "startChar": 4,
+        "endLine": 62,
+        "endChar": 9
+      },
+      "revId": "534ddf4782675c96f9dd9c6c0922e9f24adea2ee",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "10e0a006_762b6faf",
+        "filename": "libs/minikin/LocaleListCache.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 62,
+      "author": {
+        "id": 1373934
+      },
+      "writtenOn": "2019-07-31T17:33:45Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "72c041a1_67ff3549",
+      "revId": "534ddf4782675c96f9dd9c6c0922e9f24adea2ee",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "0c8e92b6_46b644e9",
         "filename": "libs/minikin/LocaleListCache.cpp",
         "patchSetId": 1
@@ -154,6 +292,30 @@
       "revId": "534ddf4782675c96f9dd9c6c0922e9f24adea2ee",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "60b81379_b7eb364b",
+        "filename": "libs/minikin/LocaleListCache.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 68,
+      "author": {
+        "id": 1373934
+      },
+      "writtenOn": "2019-07-31T17:33:45Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "0c8e92b6_46b644e9",
+      "range": {
+        "startLine": 67,
+        "startChar": 4,
+        "endLine": 68,
+        "endChar": 44
+      },
+      "revId": "534ddf4782675c96f9dd9c6c0922e9f24adea2ee",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
@@ -194,6 +356,48 @@
       "revId": "534ddf4782675c96f9dd9c6c0922e9f24adea2ee",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "54b7663e_95affa6c",
+        "filename": "libs/minikin/LocaleListCache.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 75,
+      "author": {
+        "id": 1373934
+      },
+      "writtenOn": "2019-07-31T17:33:45Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "d6b5a096_c9705f93",
+      "range": {
+        "startLine": 75,
+        "startChar": 4,
+        "endLine": 75,
+        "endChar": 66
+      },
+      "revId": "534ddf4782675c96f9dd9c6c0922e9f24adea2ee",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "4f0de76e_443c9dba",
+        "filename": "libs/minikin/LocaleListCache.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 75,
+      "author": {
+        "id": 1373934
+      },
+      "writtenOn": "2019-07-31T17:33:45Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "560ca484_3df9aaef",
+      "revId": "534ddf4782675c96f9dd9c6c0922e9f24adea2ee",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
@@ -243,6 +447,54 @@
     },
     {
       "key": {
+        "uuid": "c3ae1aaa_2a09af6f",
+        "filename": "libs/minikin/LocaleListCache.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 84,
+      "author": {
+        "id": 1373934
+      },
+      "writtenOn": "2019-07-31T17:33:45Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "695d5423_a7d5aaef",
+      "range": {
+        "startLine": 79,
+        "startChar": 5,
+        "endLine": 84,
+        "endChar": 8
+      },
+      "revId": "534ddf4782675c96f9dd9c6c0922e9f24adea2ee",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "89b688e1_1366bcac",
+        "filename": "libs/minikin/LocaleListCache.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 84,
+      "author": {
+        "id": 1373934
+      },
+      "writtenOn": "2019-07-31T17:33:45Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "39741232_a71304ee",
+      "range": {
+        "startLine": 80,
+        "startChar": 4,
+        "endLine": 84,
+        "endChar": 8
+      },
+      "revId": "534ddf4782675c96f9dd9c6c0922e9f24adea2ee",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "dba7ebd7_f817b359",
         "filename": "libs/minikin/LocaleListCache.cpp",
         "patchSetId": 1
@@ -289,6 +541,54 @@
     },
     {
       "key": {
+        "uuid": "938bb16d_9dfdef15",
+        "filename": "libs/minikin/LocaleListCache.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 85,
+      "author": {
+        "id": 1373934
+      },
+      "writtenOn": "2019-07-31T17:33:45Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "57181832_ae296371",
+      "range": {
+        "startLine": 85,
+        "startChar": 8,
+        "endLine": 85,
+        "endChar": 96
+      },
+      "revId": "534ddf4782675c96f9dd9c6c0922e9f24adea2ee",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "470f1e57_74aa906b",
+        "filename": "libs/minikin/LocaleListCache.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 85,
+      "author": {
+        "id": 1373934
+      },
+      "writtenOn": "2019-07-31T17:33:45Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "dba7ebd7_f817b359",
+      "range": {
+        "startLine": 85,
+        "startChar": 53,
+        "endLine": 85,
+        "endChar": 95
+      },
+      "revId": "534ddf4782675c96f9dd9c6c0922e9f24adea2ee",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "7de8c26b_9ffa1363",
         "filename": "libs/minikin/LocaleListCache.cpp",
         "patchSetId": 1
@@ -309,6 +609,30 @@
       "revId": "534ddf4782675c96f9dd9c6c0922e9f24adea2ee",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "d5bc1976_225977d0",
+        "filename": "libs/minikin/LocaleListCache.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 88,
+      "author": {
+        "id": 1373934
+      },
+      "writtenOn": "2019-07-31T17:33:45Z",
+      "side": 1,
+      "message": "Looks good, this is the closes representation of original logic. Thanks!",
+      "parentUuid": "7de8c26b_9ffa1363",
+      "range": {
+        "startLine": 85,
+        "startChar": 4,
+        "endLine": 88,
+        "endChar": 5
+      },
+      "revId": "534ddf4782675c96f9dd9c6c0922e9f24adea2ee",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
