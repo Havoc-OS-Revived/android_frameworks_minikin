@@ -48,11 +48,42 @@ static size_t toLanguageTag(char* output, size_t outSize, const StringPiece& loc
         output[0] = '\0';
         return 0;
     }
+    std::string canonicalized = std::string(output, outLength);
+    ALOGD("uloc_canonicalize(\"%s\"): %s", localeString.c_str(), canonicalized.c_str());
+
+    char lang[ULOC_LANG_CAPACITY];
+    memset(lang, 0, ULOC_LANG_CAPACITY);
+    outLength = uloc_getLanguage(output, lang, ULOC_LANG_CAPACITY, &uErr);
+    if (U_FAILURE(uErr)) {
+        ALOGD("uloc_getLanguage(\"%s\") failed: %s", canonicalized.c_str(), u_errorName(uErr));
+        output[0] = '\0';
+        return 0;
+    }
+    ALOGD("uloc_getLanguage(\"%s\"): '%s'", canonicalized.c_str(), lang);
+
+    // "und" and "root" have empty language
+    bool undOrRoot = outLength == 0;
+
+    char script[ULOC_SCRIPT_CAPACITY];
+    memset(script, 0, ULOC_SCRIPT_CAPACITY);
+    outLength = uloc_getScript(output, script, ULOC_SCRIPT_CAPACITY, &uErr);
+    if (U_FAILURE(uErr)) {
+        ALOGD("uloc_getScript(\"%s\") failed: %s", canonicalized.c_str(), u_errorName(uErr));
+        output[0] = '\0';
+        return 0;
+    }
+    ALOGD("uloc_getScript(\"%s\"): '%s'", canonicalized.c_str(), script);
+
+    size_t scriptLength = outLength;
 
     // Preserve "und" and "und-****" since uloc_addLikelySubtags changes "und" to "en-Latn-US".
-    if (strncmp(output, "und", 3) == 0 &&
-        (outLength == 3 || (outLength == 8 && output[3] == '_'))) {
-        output[3] = '-';  // to be language tag.
+    // if (strncmp(output, "und", 3) == 0 &&
+    //     (outLength == 3 || (outLength == 8 && output[3] == '_'))) {
+    //     output[3] = '-';  // to be language tag.
+    //     return outLength;
+    // }
+    if (undOrRoot && (canonicalized.length() == 3 || canonicalized.length() - scriptLength <= 1)) {
+        outLength = (size_t)snprintf(output, outSize, "und-%s", script);
         return outLength;
     }
 
