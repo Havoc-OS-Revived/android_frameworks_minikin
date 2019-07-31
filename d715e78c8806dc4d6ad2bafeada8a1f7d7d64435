@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "bceb47b7_ed4efad6",
+        "filename": "libs/minikin/LocaleListCache.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 58,
+      "author": {
+        "id": 1047684
+      },
+      "writtenOn": "2019-07-31T18:26:50Z",
+      "side": 1,
+      "message": "I might have not been providing the best solution. But nona@ reminds me that the empty string is a Locale ID, not a language tag.\n\nCould you try replace this with uloc_toLanguageTag? I assume it gives the same result but check if all tests pass.",
+      "range": {
+        "startLine": 54,
+        "startChar": 8,
+        "endLine": 58,
+        "endChar": 76
+      },
+      "revId": "d715e78c8806dc4d6ad2bafeada8a1f7d7d64435",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
