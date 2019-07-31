@@ -22,6 +22,30 @@
       "revId": "d715e78c8806dc4d6ad2bafeada8a1f7d7d64435",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "6ae58dcf_6d78b084",
+        "filename": "libs/minikin/LocaleListCache.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 58,
+      "author": {
+        "id": 1062848
+      },
+      "writtenOn": "2019-07-31T22:05:34Z",
+      "side": 1,
+      "message": "The motivation here is\n\nWe need all language code, script code and country code for font itemization or line breaking. On the other hand, the platform may only give limited information, e.g. \"zh\", \"en-US\".\nTo get missing info from these locale string, we use uloc_addLikelySubtags which only accepts ICU Locale representation.\n\nProbably we should use uloc_forLanguageTag instead of uloc_canonicalize ? since the \"output\" here is always BCP47 language code.",
+      "parentUuid": "bceb47b7_ed4efad6",
+      "range": {
+        "startLine": 54,
+        "startChar": 8,
+        "endLine": 58,
+        "endChar": 76
+      },
+      "revId": "d715e78c8806dc4d6ad2bafeada8a1f7d7d64435",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
