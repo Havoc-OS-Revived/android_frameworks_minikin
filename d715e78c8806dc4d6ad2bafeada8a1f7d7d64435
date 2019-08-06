@@ -46,6 +46,30 @@
       "revId": "d715e78c8806dc4d6ad2bafeada8a1f7d7d64435",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "5a5adcd9_e6796da9",
+        "filename": "libs/minikin/LocaleListCache.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 58,
+      "author": {
+        "id": 1047684
+      },
+      "writtenOn": "2019-08-06T18:21:36Z",
+      "side": 1,
+      "message": "As discussed offline with nikita, I think the current code is closer to what we had before ICU upgrade. Nikita will prepare a follow-up CL for the change uloc_forLanguageTag instead of uloc_canonicalize",
+      "parentUuid": "6ae58dcf_6d78b084",
+      "range": {
+        "startLine": 54,
+        "startChar": 8,
+        "endLine": 58,
+        "endChar": 76
+      },
+      "revId": "d715e78c8806dc4d6ad2bafeada8a1f7d7d64435",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
     }
   ]
 }
