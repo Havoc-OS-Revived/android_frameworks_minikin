@@ -2,6 +2,29 @@
   "comments": [
     {
       "key": {
+        "uuid": "5fa8eff6_81303722",
+        "filename": "libs/minikin/LocaleListCache.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 35,
+      "author": {
+        "id": 1103203
+      },
+      "writtenOn": "2019-08-07T13:18:06Z",
+      "side": 1,
+      "message": "What\u0027s the exact contract here? Do we know that output has exactly outSize + 1 bytes, and that outSize is \u003e\u003d 0? I.e. are we sure that output[0] doesn\u0027t write to unallocated memory?",
+      "range": {
+        "startLine": 35,
+        "startChar": 0,
+        "endLine": 35,
+        "endChar": 21
+      },
+      "revId": "d715e78c8806dc4d6ad2bafeada8a1f7d7d64435",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "bceb47b7_ed4efad6",
         "filename": "libs/minikin/LocaleListCache.cpp",
         "patchSetId": 2
