@@ -40,23 +40,14 @@ static size_t toLanguageTag(char* output, size_t outSize, const StringPiece& loc
     std::string localeString = locale.toString();  // ICU only understands C-style string.
 
     size_t outLength = 0;
+    int32_t parsedLength = 0;
     UErrorCode uErr = U_ZERO_ERROR;
-    outLength = uloc_canonicalize(localeString.c_str(), output, outSize, &uErr);
+    outLength = uloc_forLanguageTag(localeString.c_str(), output, outSize, &parsedLength, &uErr);
     if (U_FAILURE(uErr)) {
         // unable to build a proper locale identifier
-        ALOGD("uloc_canonicalize(\"%s\") failed: %s", localeString.c_str(), u_errorName(uErr));
+        ALOGD("uloc_forLanguageTag(\"%s\") failed: %s", localeString.c_str(), u_errorName(uErr));
         output[0] = '\0';
         return 0;
-    }
-
-    // Preserve "" and "_****" since uloc_addLikelySubtags changes "" to "en_Latn_US".
-    if (outLength == 0 || (outLength == 5 && output[0] == '_')) {
-        if (output[0] == '_') {
-            output[0] = '-';
-        }
-        std::string buf(output, outLength);
-        outLength = (size_t)snprintf(output, outSize, "und%s", buf.c_str());
-        return outLength;
     }
 
     char likelyChars[ULOC_FULLNAME_CAPACITY];

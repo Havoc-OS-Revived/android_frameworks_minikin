@@ -139,6 +139,7 @@ static inline bool isValidLanguageCode(const StringPiece& buffer) {
     if (!isLowercase(buffer[0])) return false;
     if (!isLowercase(buffer[1])) return false;
     if (buffer.length() == 3 && !isLowercase(buffer[2])) return false;
+    if (buffer.length() == 3 && buffer == "und") return false;
     return true;
 }
 
