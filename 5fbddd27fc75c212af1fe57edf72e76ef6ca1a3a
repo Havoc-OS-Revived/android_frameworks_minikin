@@ -22,6 +22,30 @@
       "revId": "5fbddd27fc75c212af1fe57edf72e76ef6ca1a3a",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "3f3073f4_b72da2ee",
+        "filename": "libs/minikin/LocaleListCache.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 59,
+      "author": {
+        "id": 1373934
+      },
+      "writtenOn": "2019-10-01T19:00:11Z",
+      "side": 0,
+      "message": "Now addLikelySubtags() only for non-und locales",
+      "parentUuid": "e5785db1_fe7cc1cf",
+      "range": {
+        "startLine": 54,
+        "startChar": 8,
+        "endLine": 59,
+        "endChar": 25
+      },
+      "revId": "5fbddd27fc75c212af1fe57edf72e76ef6ca1a3a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
