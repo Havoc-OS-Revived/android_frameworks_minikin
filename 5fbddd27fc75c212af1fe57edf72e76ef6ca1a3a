@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "e5785db1_fe7cc1cf",
+        "filename": "libs/minikin/LocaleListCache.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 59,
+      "author": {
+        "id": 1047684
+      },
+      "writtenOn": "2019-10-01T16:39:34Z",
+      "side": 0,
+      "message": "why removing the if-condition and this code block?\n\nAlso, you may also try to replace this block by uloc_toLanguageTag if all tests pass.",
+      "range": {
+        "startLine": 54,
+        "startChar": 8,
+        "endLine": 59,
+        "endChar": 25
+      },
+      "revId": "5fbddd27fc75c212af1fe57edf72e76ef6ca1a3a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
