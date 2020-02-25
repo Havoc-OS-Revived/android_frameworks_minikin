@@ -29,6 +29,8 @@
 #include "LocaleListCache.h"
 #include "MinikinInternal.h"
 
+#include "Debug.h"
+
 using std::vector;
 
 namespace minikin {
@@ -474,6 +476,16 @@ std::vector<FontCollection::Run> FontCollection::itemize(U16StringPiece text, Fo
     if (result.size() > runMax) {
         // The itemization has terminated since it reaches the runMax. Remove last unfinalized runs.
         result.resize(runMax);
+    }
+    for (const auto& run : result) {
+        std::string out = getFontName(*run.fakedFont.font);
+        out += ": ";
+        for (int i = run.start; i < run.end; ++i) {
+            char buf[64] = {};
+            snprintf(buf, 64, "U+%04X, ", string[i]);
+            out += buf;
+        }
+        ALOGE("%s", out.c_str());
     }
     return result;
 }
