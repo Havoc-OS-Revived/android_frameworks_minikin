@@ -17,7 +17,6 @@
 #ifndef MINIKIN_TEST_ICU_ENVIRONMENT_H
 #define MINIKIN_TEST_ICU_ENVIRONMENT_H
 
-#include <aicu/AIcu.h>
 #include <gtest/gtest.h>
 
 namespace minikin {
@@ -27,11 +26,9 @@ public:
     ICUEnvironment() : testing::Environment() {}
 
     virtual void SetUp() override {
-        AIcu_register();
     }
 
     virtual void TearDown() override {
-        AIcu_deregister();
     }
 };
 
