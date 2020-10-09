@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "e0ade276_55b851fc",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1038039
+      },
+      "writtenOn": "2020-10-09T13:15:16Z",
+      "side": 1,
+      "message": "LGTM but that shouldn\u0027t carry much weight. I don\u0027t know if there\u0027s an obvious owner, though so +2",
+      "revId": "f0180647b5ce467e81f7249f5f0ef7b64383f314",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
