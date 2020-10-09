@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e437c75b_f5a3f58f",
+        "filename": "tests/unittest/ICUEnvironment.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 24,
+      "author": {
+        "id": 1038039
+      },
+      "writtenOn": "2020-10-09T10:31:07Z",
+      "side": 1,
+      "message": "FYI - Looks like this class is now pointless? Follow up to remove entirely?",
+      "range": {
+        "startLine": 24,
+        "startChar": 6,
+        "endLine": 24,
+        "endChar": 20
+      },
+      "revId": "ec8e865e537f093b40b644d7dbec023469dd19cc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
