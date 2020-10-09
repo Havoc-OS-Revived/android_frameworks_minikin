@@ -22,6 +22,30 @@
       },
       "revId": "ec8e865e537f093b40b644d7dbec023469dd19cc",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "3fad0c8f_9f705df4",
+        "filename": "tests/unittest/ICUEnvironment.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 24,
+      "author": {
+        "id": 1047684
+      },
+      "writtenOn": "2020-10-09T13:14:03Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "e437c75b_f5a3f58f",
+      "range": {
+        "startLine": 24,
+        "startChar": 6,
+        "endLine": 24,
+        "endChar": 20
+      },
+      "revId": "ec8e865e537f093b40b644d7dbec023469dd19cc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
