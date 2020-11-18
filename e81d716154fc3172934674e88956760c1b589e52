@@ -1,0 +1,9 @@
+Open-Source-Licensing+1: Lint 🤖 <ayeaye-gerrit@google.com>
+Code-Review+2: vichang <vichang@google.com>
+Presubmit-Verified+1: Treehugger Robot <treehugger-gerrit@google.com>
+Lint+1: Lint 🤖 <ayeaye-gerrit@google.com>
+Submitted-by: Filip Filmar <fmil@google.com>
+Submitted-at: Wed, 18 Nov 2020 06:37:06 +0000
+Reviewed-on: https://android-review.googlesource.com/c/platform/frameworks/minikin/+/1502157
+Project: platform/frameworks/minikin
+Branch: refs/heads/master
