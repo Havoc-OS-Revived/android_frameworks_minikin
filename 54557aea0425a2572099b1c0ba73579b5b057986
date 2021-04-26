@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "4a4455d8_7fd5f8b7",
+        "filename": "libs/minikin/Android.bp",
+        "patchSetId": 1
+      },
+      "lineNbr": 88,
+      "author": {
+        "id": 1121838
+      },
+      "writtenOn": "2021-04-26T20:06:54Z",
+      "side": 1,
+      "message": "looks like it needs to be exported to fix the TH error",
+      "revId": "54557aea0425a2572099b1c0ba73579b5b057986",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
