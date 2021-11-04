@@ -16,6 +16,74 @@
       "message": "PTAL",
       "revId": "0b5dcf3608fd0df458802bfa809b0740df362622",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "5b5ffe7b_b4aa3dbb",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1376662
+      },
+      "writtenOn": "2021-11-04T23:44:58Z",
+      "side": 1,
+      "message": "LGTM! comment requests 😊\n",
+      "revId": "0b5dcf3608fd0df458802bfa809b0740df362622",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "5641e83a_799422e1",
+        "filename": "libs/minikin/FontCollection.cpp",
+        "patchSetId": 3
+      },
+      "lineNbr": 101,
+      "author": {
+        "id": 1376662
+      },
+      "writtenOn": "2021-11-04T23:44:58Z",
+      "side": 1,
+      "message": "If not reachable, please document why and what we should we do if it later is reached.",
+      "revId": "0b5dcf3608fd0df458802bfa809b0740df362622",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e21a9480_ca2a04b6",
+        "filename": "libs/minikin/FontCollection.cpp",
+        "patchSetId": 3
+      },
+      "lineNbr": 608,
+      "author": {
+        "id": 1376662
+      },
+      "writtenOn": "2021-11-04T23:44:58Z",
+      "side": 1,
+      "message": "This section is hard to read; does introducing a named function to calculate breakRun improve readability?",
+      "revId": "0b5dcf3608fd0df458802bfa809b0740df362622",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "20db25f9_7940232e",
+        "filename": "libs/minikin/FontCollection.cpp",
+        "patchSetId": 3
+      },
+      "lineNbr": 613,
+      "author": {
+        "id": 1376662
+      },
+      "writtenOn": "2021-11-04T23:44:58Z",
+      "side": 1,
+      "message": "This is the only place familyindices is reassigned, add comment for why 😊\n\nDiscussed offline, please add a bit of a comment to this block explaining the run modification logic here",
+      "revId": "0b5dcf3608fd0df458802bfa809b0740df362622",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
