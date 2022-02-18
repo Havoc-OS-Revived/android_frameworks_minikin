@@ -42,6 +42,13 @@ cc_test {
         "libz",
     ],
 
+    tidy_timeout_srcs: [
+        "FontCollectionItemizeTest.cpp",
+        "FontFamilyTest.cpp",
+        "HyphenatorTest.cpp",
+        "WordBreakerTests.cpp",
+    ],
+
     srcs: [
         "AndroidLineBreakerHelperTest.cpp",
         "BidiUtilsTest.cpp",
