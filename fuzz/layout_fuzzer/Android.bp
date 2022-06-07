@@ -1,0 +1,25 @@
+cc_fuzz {
+    name: "layout_fuzzer",
+    srcs: [
+      "layout_fuzzer.cpp",
+    ],
+    static_libs: [
+      "libminikin",
+      "libminikin-tests-util",
+       "libxml2",
+    ],
+    shared_libs: [
+            "liblog",
+            "libharfbuzz_ng",
+            "libft2",
+            "libandroidicu",
+            "libutils",
+            "libz",
+        ],
+    header_libs: [
+            "libminikin_headers",
+            "libminikin-headers-for-tests",
+            ],
+    corpus: ["corpus/*"],
+    data: ["data/*"],
+}
