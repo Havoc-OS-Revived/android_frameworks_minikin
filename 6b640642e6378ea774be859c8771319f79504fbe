@@ -1,6 +1,52 @@
 {
   "comments": [
     {
+      "unresolved": true,
+      "key": {
+        "uuid": "f22554ca_bc3b85aa",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 8,
+      "author": {
+        "id": 1889939
+      },
+      "writtenOn": "2022-06-08T05:07:07Z",
+      "side": 1,
+      "message": "Please refer to this link for a sample commit message - https://android-review.googlesource.com/c/platform/frameworks/av/+/1533166",
+      "range": {
+        "startLine": 7,
+        "startChar": 0,
+        "endLine": 8,
+        "endChar": 27
+      },
+      "revId": "6b640642e6378ea774be859c8771319f79504fbe",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "9cda55d7_9df31222",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 11,
+      "author": {
+        "id": 1889939
+      },
+      "writtenOn": "2022-06-08T05:07:07Z",
+      "side": 1,
+      "message": "Only one Change-Id should be present",
+      "range": {
+        "startLine": 9,
+        "startChar": 0,
+        "endLine": 11,
+        "endChar": 52
+      },
+      "revId": "6b640642e6378ea774be859c8771319f79504fbe",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": false,
       "key": {
         "uuid": "324046bb_6845802e",
@@ -14,6 +60,328 @@
       "writtenOn": "2022-06-07T12:14:57Z",
       "side": 1,
       "message": "Hey Ayushi,\n\nI have written a fuzzer for appendLayout function of Layout class in libminikin. It would be great if you can review the fuzzer.\n\nRegards,\nBiddu",
+      "revId": "6b640642e6378ea774be859c8771319f79504fbe",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "2cd644d3_3ddfbd45",
+        "filename": "fuzz/layout_fuzzer/Android.bp",
+        "patchSetId": 1
+      },
+      "lineNbr": 1,
+      "author": {
+        "id": 1889939
+      },
+      "writtenOn": "2022-06-08T05:07:07Z",
+      "side": 1,
+      "message": "A Copyright header should be present at the beginning of the file",
+      "range": {
+        "startLine": 1,
+        "startChar": 0,
+        "endLine": 1,
+        "endChar": 7
+      },
+      "revId": "6b640642e6378ea774be859c8771319f79504fbe",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "b58a33ea_81d46bb2",
+        "filename": "fuzz/layout_fuzzer/Android.bp",
+        "patchSetId": 1
+      },
+      "lineNbr": 22,
+      "author": {
+        "id": 1889939
+      },
+      "writtenOn": "2022-06-08T05:07:07Z",
+      "side": 1,
+      "message": "The formatting for Android.bp could be done using `bpformat -w Android.bp` command",
+      "range": {
+        "startLine": 20,
+        "startChar": 13,
+        "endLine": 22,
+        "endChar": 14
+      },
+      "revId": "6b640642e6378ea774be859c8771319f79504fbe",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "9679c4d5_e550840a",
+        "filename": "fuzz/layout_fuzzer/Android.bp",
+        "patchSetId": 1
+      },
+      "lineNbr": 24,
+      "author": {
+        "id": 1889939
+      },
+      "writtenOn": "2022-06-08T05:07:07Z",
+      "side": 1,
+      "message": "data is not required. \u0027corpus\u0027 should suffice",
+      "range": {
+        "startLine": 24,
+        "startChar": 4,
+        "endLine": 24,
+        "endChar": 21
+      },
+      "revId": "6b640642e6378ea774be859c8771319f79504fbe",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d4c1b6ce_6fe30f1c",
+        "filename": "fuzz/layout_fuzzer/Android.bp",
+        "patchSetId": 1
+      },
+      "lineNbr": 25,
+      "author": {
+        "id": 1889939
+      },
+      "writtenOn": "2022-06-08T05:07:07Z",
+      "side": 1,
+      "message": "A new line should be present at the end of the file",
+      "range": {
+        "startLine": 25,
+        "startChar": 0,
+        "endLine": 25,
+        "endChar": 1
+      },
+      "revId": "6b640642e6378ea774be859c8771319f79504fbe",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "4b16534e_0eaa19d6",
+        "filename": "fuzz/layout_fuzzer/layout_fuzzer.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 1,
+      "author": {
+        "id": 1889939
+      },
+      "writtenOn": "2022-06-08T05:07:07Z",
+      "side": 1,
+      "message": "A Copyright header should be preset at the beginning of the file",
+      "range": {
+        "startLine": 1,
+        "startChar": 0,
+        "endLine": 1,
+        "endChar": 18
+      },
+      "revId": "6b640642e6378ea774be859c8771319f79504fbe",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "19c43ae9_2ded68b1",
+        "filename": "fuzz/layout_fuzzer/layout_fuzzer.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 29,
+      "author": {
+        "id": 1889939
+      },
+      "writtenOn": "2022-06-08T05:07:07Z",
+      "side": 1,
+      "message": "FDP could be used to derive values for these arguments",
+      "range": {
+        "startLine": 28,
+        "startChar": 53,
+        "endLine": 29,
+        "endChar": 71
+      },
+      "revId": "6b640642e6378ea774be859c8771319f79504fbe",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "eb6de677_1671e7ab",
+        "filename": "fuzz/layout_fuzzer/layout_fuzzer.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 39,
+      "author": {
+        "id": 1889939
+      },
+      "writtenOn": "2022-06-08T05:07:07Z",
+      "side": 1,
+      "message": "FDP could be used to derive values instead of hardcoding",
+      "range": {
+        "startLine": 39,
+        "startChar": 17,
+        "endLine": 39,
+        "endChar": 22
+      },
+      "revId": "6b640642e6378ea774be859c8771319f79504fbe",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a2ef8d5d_c4614086",
+        "filename": "fuzz/layout_fuzzer/layout_fuzzer.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 79,
+      "author": {
+        "id": 1889939
+      },
+      "writtenOn": "2022-06-08T05:07:07Z",
+      "side": 1,
+      "message": "ConsumeRandomLengthString() shall consume all the remaining bytes. So, any subsequent call to FDP would not have any bytes left and would just return default values.\n\nIf only a few bytes of data are meant to be consumed for deriving string, FuzzedDataProvider::ConsumeRandomLengthString(size_t max_length) should be used",
+      "range": {
+        "startLine": 79,
+        "startChar": 34,
+        "endLine": 79,
+        "endChar": 65
+      },
+      "revId": "6b640642e6378ea774be859c8771319f79504fbe",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ae1ba05f_10d06947",
+        "filename": "fuzz/layout_fuzzer/layout_fuzzer.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 83,
+      "author": {
+        "id": 1889939
+      },
+      "writtenOn": "2022-06-08T05:07:07Z",
+      "side": 1,
+      "message": "This appears unused and can be removed",
+      "range": {
+        "startLine": 83,
+        "startChar": 4,
+        "endLine": 83,
+        "endChar": 35
+      },
+      "revId": "6b640642e6378ea774be859c8771319f79504fbe",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "9ca1bdd7_06dbaa7c",
+        "filename": "fuzz/layout_fuzzer/layout_fuzzer.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 90,
+      "author": {
+        "id": 1889939
+      },
+      "writtenOn": "2022-06-08T05:07:07Z",
+      "side": 1,
+      "message": "1. Is the absolute path required? It may not work every time as target architecture may differ on different devices. Hence, the \u0027x86\u0027 folder may not exist. Can a relative path be used?\n\n2. If a single file is provided every time, fuzzing will not be effective.\nThe corpus folder also contains a \u0027.ttf\u0027 file  in this fuzzer. So, the \u0027data\u0027 argument in LLVMFuzzerTestOneInput() can be used to create a new .ttf file on the go and that can be used as the font_file.",
+      "range": {
+        "startLine": 90,
+        "startChar": 35,
+        "endLine": 90,
+        "endChar": 83
+      },
+      "revId": "6b640642e6378ea774be859c8771319f79504fbe",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "4364deee_40f20b3c",
+        "filename": "fuzz/layout_fuzzer/layout_fuzzer.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 100,
+      "author": {
+        "id": 1889939
+      },
+      "writtenOn": "2022-06-08T05:07:07Z",
+      "side": 1,
+      "message": "StartHyphenEdit has 3 possible options. So, one of these options could be chosen based on FDP rather than hard-coding one option\n\nReference: https://cs.android.com/android/platform/superproject/+/master:frameworks/minikin/include/minikin/Hyphenator.h;l\u003d86?q\u003dStartHyphenEdit",
+      "range": {
+        "startLine": 100,
+        "startChar": 55,
+        "endLine": 100,
+        "endChar": 79
+      },
+      "revId": "6b640642e6378ea774be859c8771319f79504fbe",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "aa8dac8e_2a685c31",
+        "filename": "fuzz/layout_fuzzer/layout_fuzzer.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 100,
+      "author": {
+        "id": 1889939
+      },
+      "writtenOn": "2022-06-08T05:07:07Z",
+      "side": 1,
+      "message": "Bidi has 6 possible options. So, FDP can be used to select one.\n\nReference: https://cs.android.com/android/platform/superproject/+/master:frameworks/minikin/include/minikin/Layout.h;l\u003d47;drc\u003dbbe77d66e7bee8bd1f0bc7e5492b5376b0207ef6",
+      "range": {
+        "startLine": 100,
+        "startChar": 37,
+        "endLine": 100,
+        "endChar": 46
+      },
+      "revId": "6b640642e6378ea774be859c8771319f79504fbe",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "1f599902_b4efdfec",
+        "filename": "fuzz/layout_fuzzer/layout_fuzzer.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 101,
+      "author": {
+        "id": 1889939
+      },
+      "writtenOn": "2022-06-08T05:07:07Z",
+      "side": 1,
+      "message": "Similar for EndHyphenEdit: https://cs.android.com/android/platform/superproject/+/master:frameworks/minikin/include/minikin/Hyphenator.h;l\u003d73;bpv\u003d0;bpt\u003d1",
+      "range": {
+        "startLine": 101,
+        "startChar": 18,
+        "endLine": 101,
+        "endChar": 40
+      },
+      "revId": "6b640642e6378ea774be859c8771319f79504fbe",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "366f3ce1_24d35d47",
+        "filename": "fuzz/layout_fuzzer/layout_fuzzer.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 107,
+      "author": {
+        "id": 1889939
+      },
+      "writtenOn": "2022-06-08T05:07:07Z",
+      "side": 1,
+      "message": "Please add a new line at the end",
+      "range": {
+        "startLine": 107,
+        "startChar": 0,
+        "endLine": 107,
+        "endChar": 1
+      },
       "revId": "6b640642e6378ea774be859c8771319f79504fbe",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
