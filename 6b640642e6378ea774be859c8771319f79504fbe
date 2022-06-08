@@ -296,6 +296,29 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "55d759a1_47712735",
+        "filename": "fuzz/layout_fuzzer/layout_fuzzer.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 95,
+      "author": {
+        "id": 1889939
+      },
+      "writtenOn": "2022-06-08T08:04:23Z",
+      "side": 1,
+      "message": "It would be better to not do such validations in the fuzzer and instead update the module to gracefully handle invalid cases",
+      "range": {
+        "startLine": 95,
+        "startChar": 8,
+        "endLine": 95,
+        "endChar": 29
+      },
+      "revId": "6b640642e6378ea774be859c8771319f79504fbe",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "4364deee_40f20b3c",
         "filename": "fuzz/layout_fuzzer/layout_fuzzer.cpp",
         "patchSetId": 1
