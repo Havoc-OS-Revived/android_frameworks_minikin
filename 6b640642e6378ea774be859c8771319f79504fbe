@@ -184,6 +184,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "1f01ca7d_3e4367b5",
+        "filename": "fuzz/layout_fuzzer/Android.bp",
+        "patchSetId": 1
+      },
+      "lineNbr": 22,
+      "author": {
+        "id": 1946226
+      },
+      "writtenOn": "2022-06-08T11:50:44Z",
+      "side": 1,
+      "message": "i get the error command not found\nCan you share the installation instructions for this?",
+      "parentUuid": "b58a33ea_81d46bb2",
+      "range": {
+        "startLine": 20,
+        "startChar": 13,
+        "endLine": 22,
+        "endChar": 14
+      },
+      "revId": "6b640642e6378ea774be859c8771319f79504fbe",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "9679c4d5_e550840a",
         "filename": "fuzz/layout_fuzzer/Android.bp",
         "patchSetId": 1
@@ -218,6 +242,30 @@
       "writtenOn": "2022-06-08T05:07:07Z",
       "side": 1,
       "message": "A new line should be present at the end of the file",
+      "range": {
+        "startLine": 25,
+        "startChar": 0,
+        "endLine": 25,
+        "endChar": 1
+      },
+      "revId": "6b640642e6378ea774be859c8771319f79504fbe",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "07b93448_41975d81",
+        "filename": "fuzz/layout_fuzzer/Android.bp",
+        "patchSetId": 1
+      },
+      "lineNbr": 25,
+      "author": {
+        "id": 1946226
+      },
+      "writtenOn": "2022-06-08T11:50:44Z",
+      "side": 1,
+      "message": "done",
+      "parentUuid": "d4c1b6ce_6fe30f1c",
       "range": {
         "startLine": 25,
         "startChar": 0,
@@ -687,6 +735,30 @@
       "writtenOn": "2022-06-08T05:07:07Z",
       "side": 1,
       "message": "Please add a new line at the end",
+      "range": {
+        "startLine": 107,
+        "startChar": 0,
+        "endLine": 107,
+        "endChar": 1
+      },
+      "revId": "6b640642e6378ea774be859c8771319f79504fbe",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "d3090fac_dcf46252",
+        "filename": "fuzz/layout_fuzzer/layout_fuzzer.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 107,
+      "author": {
+        "id": 1946226
+      },
+      "writtenOn": "2022-06-08T11:50:44Z",
+      "side": 1,
+      "message": "done",
+      "parentUuid": "366f3ce1_24d35d47",
       "range": {
         "startLine": 107,
         "startChar": 0,
