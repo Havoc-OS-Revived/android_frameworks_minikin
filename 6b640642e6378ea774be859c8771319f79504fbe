@@ -24,6 +24,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "efd205b8_16718aa8",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 8,
+      "author": {
+        "id": 1946226
+      },
+      "writtenOn": "2022-06-08T10:59:51Z",
+      "side": 1,
+      "message": "done",
+      "parentUuid": "f22554ca_bc3b85aa",
+      "range": {
+        "startLine": 7,
+        "startChar": 0,
+        "endLine": 8,
+        "endChar": 27
+      },
+      "revId": "6b640642e6378ea774be859c8771319f79504fbe",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "9cda55d7_9df31222",
@@ -37,6 +61,30 @@
       "writtenOn": "2022-06-08T05:07:07Z",
       "side": 1,
       "message": "Only one Change-Id should be present",
+      "range": {
+        "startLine": 9,
+        "startChar": 0,
+        "endLine": 11,
+        "endChar": 52
+      },
+      "revId": "6b640642e6378ea774be859c8771319f79504fbe",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "05aeaa2e_bc92f248",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 11,
+      "author": {
+        "id": 1946226
+      },
+      "writtenOn": "2022-06-08T10:59:51Z",
+      "side": 1,
+      "message": "done",
+      "parentUuid": "9cda55d7_9df31222",
       "range": {
         "startLine": 9,
         "startChar": 0,
@@ -77,6 +125,30 @@
       "writtenOn": "2022-06-08T05:07:07Z",
       "side": 1,
       "message": "A Copyright header should be present at the beginning of the file",
+      "range": {
+        "startLine": 1,
+        "startChar": 0,
+        "endLine": 1,
+        "endChar": 7
+      },
+      "revId": "6b640642e6378ea774be859c8771319f79504fbe",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "f70ee7c4_13a08b7b",
+        "filename": "fuzz/layout_fuzzer/Android.bp",
+        "patchSetId": 1
+      },
+      "lineNbr": 1,
+      "author": {
+        "id": 1946226
+      },
+      "writtenOn": "2022-06-08T10:59:51Z",
+      "side": 1,
+      "message": "/******************************************************************************\n *\n * Copyright (C) 2020 The Android Open Source Project\n *\n * Licensed under the Apache License, Version 2.0 (the \"License\");\n * you may not use this file except in compliance with the License.\n * You may obtain a copy of the License at:\n *\n * http://www.apache.org/licenses/LICENSE-2.0\n *\n * Unless required by applicable law or agreed to in writing, software\n * distributed under the License is distributed on an \"AS IS\" BASIS,\n * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.\n * See the License for the specific language governing permissions and\n * limitations under the License.\n *\n *****************************************************************************\n */\n \n \n using the above copyright",
+      "parentUuid": "2cd644d3_3ddfbd45",
       "range": {
         "startLine": 1,
         "startChar": 0,
@@ -179,6 +251,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "69efe9e4_b36e13be",
+        "filename": "fuzz/layout_fuzzer/layout_fuzzer.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 1,
+      "author": {
+        "id": 1946226
+      },
+      "writtenOn": "2022-06-08T10:59:51Z",
+      "side": 1,
+      "message": "/******************************************************************************\n *\n * Copyright (C) 2020 The Android Open Source Project\n *\n * Licensed under the Apache License, Version 2.0 (the \"License\");\n * you may not use this file except in compliance with the License.\n * You may obtain a copy of the License at:\n *\n * http://www.apache.org/licenses/LICENSE-2.0\n *\n * Unless required by applicable law or agreed to in writing, software\n * distributed under the License is distributed on an \"AS IS\" BASIS,\n * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.\n * See the License for the specific language governing permissions and\n * limitations under the License.\n *\n *****************************************************************************\n */\n \n using this copyright",
+      "parentUuid": "4b16534e_0eaa19d6",
+      "range": {
+        "startLine": 1,
+        "startChar": 0,
+        "endLine": 1,
+        "endChar": 18
+      },
+      "revId": "6b640642e6378ea774be859c8771319f79504fbe",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "19c43ae9_2ded68b1",
@@ -192,6 +288,30 @@
       "writtenOn": "2022-06-08T05:07:07Z",
       "side": 1,
       "message": "FDP could be used to derive values for these arguments",
+      "range": {
+        "startLine": 28,
+        "startChar": 53,
+        "endLine": 29,
+        "endChar": 71
+      },
+      "revId": "6b640642e6378ea774be859c8771319f79504fbe",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "b6defefe_4e4b3035",
+        "filename": "fuzz/layout_fuzzer/layout_fuzzer.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 29,
+      "author": {
+        "id": 1946226
+      },
+      "writtenOn": "2022-06-08T10:59:51Z",
+      "side": 1,
+      "message": "done",
+      "parentUuid": "19c43ae9_2ded68b1",
       "range": {
         "startLine": 28,
         "startChar": 53,
@@ -225,6 +345,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "6578c2e9_d5428d31",
+        "filename": "fuzz/layout_fuzzer/layout_fuzzer.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 39,
+      "author": {
+        "id": 1946226
+      },
+      "writtenOn": "2022-06-08T10:59:51Z",
+      "side": 1,
+      "message": "done",
+      "parentUuid": "eb6de677_1671e7ab",
+      "range": {
+        "startLine": 39,
+        "startChar": 17,
+        "endLine": 39,
+        "endChar": 22
+      },
+      "revId": "6b640642e6378ea774be859c8771319f79504fbe",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "a2ef8d5d_c4614086",
@@ -238,6 +382,30 @@
       "writtenOn": "2022-06-08T05:07:07Z",
       "side": 1,
       "message": "ConsumeRandomLengthString() shall consume all the remaining bytes. So, any subsequent call to FDP would not have any bytes left and would just return default values.\n\nIf only a few bytes of data are meant to be consumed for deriving string, FuzzedDataProvider::ConsumeRandomLengthString(size_t max_length) should be used",
+      "range": {
+        "startLine": 79,
+        "startChar": 34,
+        "endLine": 79,
+        "endChar": 65
+      },
+      "revId": "6b640642e6378ea774be859c8771319f79504fbe",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "332a0c95_259da4c9",
+        "filename": "fuzz/layout_fuzzer/layout_fuzzer.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 79,
+      "author": {
+        "id": 1946226
+      },
+      "writtenOn": "2022-06-08T10:59:51Z",
+      "side": 1,
+      "message": "done",
+      "parentUuid": "a2ef8d5d_c4614086",
       "range": {
         "startLine": 79,
         "startChar": 34,
@@ -271,6 +439,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "bf094c41_dd34c883",
+        "filename": "fuzz/layout_fuzzer/layout_fuzzer.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 83,
+      "author": {
+        "id": 1946226
+      },
+      "writtenOn": "2022-06-08T10:59:51Z",
+      "side": 1,
+      "message": "using it now.",
+      "parentUuid": "ae1ba05f_10d06947",
+      "range": {
+        "startLine": 83,
+        "startChar": 4,
+        "endLine": 83,
+        "endChar": 35
+      },
+      "revId": "6b640642e6378ea774be859c8771319f79504fbe",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "9ca1bdd7_06dbaa7c",
@@ -284,6 +476,30 @@
       "writtenOn": "2022-06-08T05:07:07Z",
       "side": 1,
       "message": "1. Is the absolute path required? It may not work every time as target architecture may differ on different devices. Hence, the \u0027x86\u0027 folder may not exist. Can a relative path be used?\n\n2. If a single file is provided every time, fuzzing will not be effective.\nThe corpus folder also contains a \u0027.ttf\u0027 file  in this fuzzer. So, the \u0027data\u0027 argument in LLVMFuzzerTestOneInput() can be used to create a new .ttf file on the go and that can be used as the font_file.",
+      "range": {
+        "startLine": 90,
+        "startChar": 35,
+        "endLine": 90,
+        "endChar": 83
+      },
+      "revId": "6b640642e6378ea774be859c8771319f79504fbe",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "54a359bb_b56e023b",
+        "filename": "fuzz/layout_fuzzer/layout_fuzzer.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 90,
+      "author": {
+        "id": 1946226
+      },
+      "writtenOn": "2022-06-08T10:59:51Z",
+      "side": 1,
+      "message": "sample_font.ttf is the filename where the data from \u0027data\u0027 argument is dumped. As libfuzzer mutates \u0027data\u0027, contents of .ttf file will also change. Hence the inputs are not the same always.",
+      "parentUuid": "9ca1bdd7_06dbaa7c",
       "range": {
         "startLine": 90,
         "startChar": 35,
@@ -363,6 +579,54 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "5f12cabf_43fd402a",
+        "filename": "fuzz/layout_fuzzer/layout_fuzzer.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 100,
+      "author": {
+        "id": 1946226
+      },
+      "writtenOn": "2022-06-08T10:59:51Z",
+      "side": 1,
+      "message": "done",
+      "parentUuid": "4364deee_40f20b3c",
+      "range": {
+        "startLine": 100,
+        "startChar": 55,
+        "endLine": 100,
+        "endChar": 79
+      },
+      "revId": "6b640642e6378ea774be859c8771319f79504fbe",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "512db42c_f493c847",
+        "filename": "fuzz/layout_fuzzer/layout_fuzzer.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 100,
+      "author": {
+        "id": 1946226
+      },
+      "writtenOn": "2022-06-08T10:59:51Z",
+      "side": 1,
+      "message": "done",
+      "parentUuid": "aa8dac8e_2a685c31",
+      "range": {
+        "startLine": 100,
+        "startChar": 37,
+        "endLine": 100,
+        "endChar": 46
+      },
+      "revId": "6b640642e6378ea774be859c8771319f79504fbe",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "1f599902_b4efdfec",
@@ -376,6 +640,30 @@
       "writtenOn": "2022-06-08T05:07:07Z",
       "side": 1,
       "message": "Similar for EndHyphenEdit: https://cs.android.com/android/platform/superproject/+/master:frameworks/minikin/include/minikin/Hyphenator.h;l\u003d73;bpv\u003d0;bpt\u003d1",
+      "range": {
+        "startLine": 101,
+        "startChar": 18,
+        "endLine": 101,
+        "endChar": 40
+      },
+      "revId": "6b640642e6378ea774be859c8771319f79504fbe",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "52a13eb3_aa5d2fc8",
+        "filename": "fuzz/layout_fuzzer/layout_fuzzer.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 101,
+      "author": {
+        "id": 1946226
+      },
+      "writtenOn": "2022-06-08T10:59:51Z",
+      "side": 1,
+      "message": "done",
+      "parentUuid": "1f599902_b4efdfec",
       "range": {
         "startLine": 101,
         "startChar": 18,
