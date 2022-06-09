@@ -254,6 +254,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "265fee30_2dbbd558",
+        "filename": "fuzz/layout_fuzzer/Android.bp",
+        "patchSetId": 1
+      },
+      "lineNbr": 22,
+      "author": {
+        "id": 1946226
+      },
+      "writtenOn": "2022-06-09T10:04:50Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "54c6732e_83d65d83",
+      "range": {
+        "startLine": 20,
+        "startChar": 13,
+        "endLine": 22,
+        "endChar": 14
+      },
+      "revId": "6b640642e6378ea774be859c8771319f79504fbe",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "9679c4d5_e550840a",
@@ -267,6 +291,30 @@
       "writtenOn": "2022-06-08T05:07:07Z",
       "side": 1,
       "message": "data is not required. \u0027corpus\u0027 should suffice",
+      "range": {
+        "startLine": 24,
+        "startChar": 4,
+        "endLine": 24,
+        "endChar": 21
+      },
+      "revId": "6b640642e6378ea774be859c8771319f79504fbe",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "348e8de3_f4604b97",
+        "filename": "fuzz/layout_fuzzer/Android.bp",
+        "patchSetId": 1
+      },
+      "lineNbr": 24,
+      "author": {
+        "id": 1946226
+      },
+      "writtenOn": "2022-06-09T10:04:50Z",
+      "side": 1,
+      "message": "need a data folder to store the files created during the fuzzing process",
+      "parentUuid": "9679c4d5_e550840a",
       "range": {
         "startLine": 24,
         "startChar": 4,
@@ -619,6 +667,30 @@
       "writtenOn": "2022-06-08T08:04:23Z",
       "side": 1,
       "message": "It would be better to not do such validations in the fuzzer and instead update the module to gracefully handle invalid cases",
+      "range": {
+        "startLine": 95,
+        "startChar": 8,
+        "endLine": 95,
+        "endChar": 29
+      },
+      "revId": "6b640642e6378ea774be859c8771319f79504fbe",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "8dc45cda_55b01ae1",
+        "filename": "fuzz/layout_fuzzer/layout_fuzzer.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 95,
+      "author": {
+        "id": 1946226
+      },
+      "writtenOn": "2022-06-09T10:04:50Z",
+      "side": 1,
+      "message": "as discussed over call, data needs to be in a certain format for the code to run. Like the font file should exist and should have Font face.",
+      "parentUuid": "55d759a1_47712735",
       "range": {
         "startLine": 95,
         "startChar": 8,
