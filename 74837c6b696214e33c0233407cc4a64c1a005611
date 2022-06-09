@@ -49,6 +49,23 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "486518b5_a6937d48",
+        "filename": "fuzz/layout_fuzzer/layout_fuzzer.cpp",
+        "patchSetId": 4
+      },
+      "lineNbr": 65,
+      "author": {
+        "id": 1877562
+      },
+      "writtenOn": "2022-06-09T05:41:44Z",
+      "side": 1,
+      "message": "nit: Please remove the commented out code.",
+      "revId": "74837c6b696214e33c0233407cc4a64c1a005611",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "01abda8b_4077dba9",
         "filename": "fuzz/layout_fuzzer/layout_fuzzer.cpp",
         "patchSetId": 4
