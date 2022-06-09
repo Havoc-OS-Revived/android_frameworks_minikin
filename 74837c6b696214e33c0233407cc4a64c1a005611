@@ -1,0 +1,119 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "357bbb80_ec42a5d6",
+        "filename": "fuzz/layout_fuzzer/Android.bp",
+        "patchSetId": 4
+      },
+      "lineNbr": 3,
+      "author": {
+        "id": 1889939
+      },
+      "writtenOn": "2022-06-09T05:34:27Z",
+      "side": 1,
+      "message": "This should be the current year. So, it will be 2022",
+      "range": {
+        "startLine": 3,
+        "startChar": 17,
+        "endLine": 3,
+        "endChar": 21
+      },
+      "revId": "74837c6b696214e33c0233407cc4a64c1a005611",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "b105b5e0_79c89fed",
+        "filename": "fuzz/layout_fuzzer/layout_fuzzer.cpp",
+        "patchSetId": 4
+      },
+      "lineNbr": 3,
+      "author": {
+        "id": 1889939
+      },
+      "writtenOn": "2022-06-09T05:34:27Z",
+      "side": 1,
+      "message": "The current year is mentioned here. So, it will be 2022",
+      "range": {
+        "startLine": 3,
+        "startChar": 17,
+        "endLine": 3,
+        "endChar": 21
+      },
+      "revId": "74837c6b696214e33c0233407cc4a64c1a005611",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "01abda8b_4077dba9",
+        "filename": "fuzz/layout_fuzzer/layout_fuzzer.cpp",
+        "patchSetId": 4
+      },
+      "lineNbr": 105,
+      "author": {
+        "id": 1889939
+      },
+      "writtenOn": "2022-06-09T05:34:27Z",
+      "side": 1,
+      "message": "Alternatively, Bidi_Values could be declared as an array and FDP\u0027s PickValueInArray() could be used to pick a value from that array\n\nReference: https://cs.android.com/android/platform/superproject/+/master:prebuilts/clang-tools/darwin-x86/lib64/clang/14.0.2/include/fuzzer/FuzzedDataProvider.h;l\u003d75?q\u003dfuzzeddataprovider",
+      "range": {
+        "startLine": 105,
+        "startChar": 25,
+        "endLine": 105,
+        "endChar": 47
+      },
+      "revId": "74837c6b696214e33c0233407cc4a64c1a005611",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "5f5518a5_200f392d",
+        "filename": "fuzz/layout_fuzzer/layout_fuzzer.cpp",
+        "patchSetId": 4
+      },
+      "lineNbr": 109,
+      "author": {
+        "id": 1889939
+      },
+      "writtenOn": "2022-06-09T05:34:27Z",
+      "side": 1,
+      "message": "Similar alternative here.\nStartHyphenEdit_Values could be declared as an array and FDP\u0027s PickValueInArray() could be used to pick a value from that array",
+      "range": {
+        "startLine": 109,
+        "startChar": 8,
+        "endLine": 109,
+        "endChar": 25
+      },
+      "revId": "74837c6b696214e33c0233407cc4a64c1a005611",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "1fc82086_46ac8ea7",
+        "filename": "fuzz/layout_fuzzer/layout_fuzzer.cpp",
+        "patchSetId": 4
+      },
+      "lineNbr": 120,
+      "author": {
+        "id": 1889939
+      },
+      "writtenOn": "2022-06-09T05:34:27Z",
+      "side": 1,
+      "message": "EndHyphenEdit_Values could be declared as an array and FDP\u0027s PickValueInArray() could be used to pick a value from that array",
+      "range": {
+        "startLine": 120,
+        "startChar": 8,
+        "endLine": 120,
+        "endChar": 23
+      },
+      "revId": "74837c6b696214e33c0233407cc4a64c1a005611",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
