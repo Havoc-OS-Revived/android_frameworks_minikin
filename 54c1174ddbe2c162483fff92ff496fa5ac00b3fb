@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "f37f982c_6663ea14",
+        "filename": "fuzz/layout_fuzzer/layout_fuzzer.cpp",
+        "patchSetId": 6
+      },
+      "lineNbr": 123,
+      "author": {
+        "id": 1889939
+      },
+      "writtenOn": "2022-06-10T05:01:04Z",
+      "side": 1,
+      "message": "Are the bytes pointed by \u0027data\u0027 pointer (provided by LibFuzzer) actually getting written to the new file?\nTo confirm once, you could check the contents of the generated \u0027data\u0027 folder once.",
+      "range": {
+        "startLine": 123,
+        "startChar": 0,
+        "endLine": 123,
+        "endChar": 21
+      },
+      "revId": "54c1174ddbe2c162483fff92ff496fa5ac00b3fb",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
