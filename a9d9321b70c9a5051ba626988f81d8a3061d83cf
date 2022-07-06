@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c5e878cc_e103f680",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1877562
+      },
+      "writtenOn": "2022-07-06T06:19:12Z",
+      "side": 1,
+      "message": "Hi Shruti, can you add one line comments in the fuzzer so that its more clear what is being done and which apis are being tested",
+      "revId": "a9d9321b70c9a5051ba626988f81d8a3061d83cf",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
