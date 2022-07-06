@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "02e40f1a_95511e04",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1106808
+      },
+      "writtenOn": "2022-07-06T17:12:31Z",
+      "side": 1,
+      "message": "It will be good for Nona to take a look as the engineer who knows minikin.",
+      "revId": "e7aecda3a4221f0bd4e4e20208da886f1970c6fb",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
