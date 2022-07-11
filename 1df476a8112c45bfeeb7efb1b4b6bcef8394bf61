@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "160a0504_842adb6c",
+        "filename": "fuzz/hyphenator_fuzzer/hyphenator_fuzzer.cpp",
+        "patchSetId": 9
+      },
+      "lineNbr": 76,
+      "author": {
+        "id": 1946226
+      },
+      "writtenOn": "2022-07-11T11:26:32Z",
+      "side": 1,
+      "message": "appending 32int values to 16int",
+      "range": {
+        "startLine": 75,
+        "startChar": 8,
+        "endLine": 76,
+        "endChar": 60
+      },
+      "revId": "1df476a8112c45bfeeb7efb1b4b6bcef8394bf61",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
