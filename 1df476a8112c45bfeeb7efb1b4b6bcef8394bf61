@@ -22,6 +22,30 @@
       },
       "revId": "1df476a8112c45bfeeb7efb1b4b6bcef8394bf61",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "5d25a56e_3a880bc5",
+        "filename": "fuzz/hyphenator_fuzzer/hyphenator_fuzzer.cpp",
+        "patchSetId": 9
+      },
+      "lineNbr": 76,
+      "author": {
+        "id": 1951817
+      },
+      "writtenOn": "2022-07-12T10:11:23Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "160a0504_842adb6c",
+      "range": {
+        "startLine": 75,
+        "startChar": 8,
+        "endLine": 76,
+        "endChar": 60
+      },
+      "revId": "1df476a8112c45bfeeb7efb1b4b6bcef8394bf61",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
