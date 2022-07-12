@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "7593d977_898e2939",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 9
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1951817
+      },
+      "writtenOn": "2022-07-12T16:22:20Z",
+      "side": 1,
+      "message": "Hi Siyamed and Seigo,\n\nI am an intern from the Android IN Security team, I have written a fuzzer for Locale.cpp and LocaleListCache.cpp.\nIt would be really great if you could review this CL.\n\nThanks \u0026 Regards,\nShruti.",
+      "revId": "9384e12dc49697da710cbecf3272eaeeeb9db923",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
