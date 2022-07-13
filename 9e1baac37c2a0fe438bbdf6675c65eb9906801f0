@@ -1,0 +1,142 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "9045478a_1b6e4379",
+        "filename": "fuzz/hyphenator_fuzzer/hyphenator_fuzzer.cpp",
+        "patchSetId": 10
+      },
+      "lineNbr": 73,
+      "author": {
+        "id": 1886735
+      },
+      "writtenOn": "2022-07-13T04:24:17Z",
+      "side": 1,
+      "message": "nit: preincrement\n\ngo/cstyle#Preincrement_and_Predecrement",
+      "range": {
+        "startLine": 73,
+        "startChar": 35,
+        "endLine": 73,
+        "endChar": 38
+      },
+      "revId": "9e1baac37c2a0fe438bbdf6675c65eb9906801f0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "dff78c50_40c36b72",
+        "filename": "fuzz/hyphenator_fuzzer/hyphenator_fuzzer.cpp",
+        "patchSetId": 10
+      },
+      "lineNbr": 85,
+      "author": {
+        "id": 1886735
+      },
+      "writtenOn": "2022-07-13T04:24:17Z",
+      "side": 1,
+      "message": "Currently all the APIs are called once in a pre-determined order. Hence it is possible to call them multiple times and in random order ? It may help to identify issues (if any).\nExample: https://source.corp.google.com/android/frameworks/native/libs/binder/tests/parcel_fuzzer/random_parcel.cpp;l\u003d61",
+      "range": {
+        "startLine": 85,
+        "startChar": 15,
+        "endLine": 85,
+        "endChar": 37
+      },
+      "revId": "9e1baac37c2a0fe438bbdf6675c65eb9906801f0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "101a2910_4bbcf3bf",
+        "filename": "fuzz/hyphenator_fuzzer/hyphenator_fuzzer.cpp",
+        "patchSetId": 10
+      },
+      "lineNbr": 90,
+      "author": {
+        "id": 1886735
+      },
+      "writtenOn": "2022-07-13T04:24:17Z",
+      "side": 1,
+      "message": "This could consume the entire data and FDP might not have data for subsequent calls. Hence it might be better to limit it to a pre-determined size.",
+      "range": {
+        "startLine": 90,
+        "startChar": 25,
+        "endLine": 90,
+        "endChar": 78
+      },
+      "revId": "9e1baac37c2a0fe438bbdf6675c65eb9906801f0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "902f12fe_706da234",
+        "filename": "fuzz/hyphenator_fuzzer/hyphenator_fuzzer.cpp",
+        "patchSetId": 10
+      },
+      "lineNbr": 94,
+      "author": {
+        "id": 1886735
+      },
+      "writtenOn": "2022-07-13T04:24:17Z",
+      "side": 1,
+      "message": "Can a vector of uint8_t be used instead ? It would avoid the allocations/deallocations.",
+      "range": {
+        "startLine": 94,
+        "startChar": 4,
+        "endLine": 94,
+        "endChar": 61
+      },
+      "revId": "9e1baac37c2a0fe438bbdf6675c65eb9906801f0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "31e73b16_62622751",
+        "filename": "fuzz/hyphenator_fuzzer/hyphenator_fuzzer.cpp",
+        "patchSetId": 10
+      },
+      "lineNbr": 104,
+      "author": {
+        "id": 1886735
+      },
+      "writtenOn": "2022-07-13T04:24:17Z",
+      "side": 1,
+      "message": "It might be better to limit the string length to a pre-determined size",
+      "range": {
+        "startLine": 102,
+        "startChar": 0,
+        "endLine": 104,
+        "endChar": 79
+      },
+      "revId": "9e1baac37c2a0fe438bbdf6675c65eb9906801f0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "12fc2c52_edca1197",
+        "filename": "fuzz/hyphenator_fuzzer/hyphenator_fuzzer.cpp",
+        "patchSetId": 10
+      },
+      "lineNbr": 124,
+      "author": {
+        "id": 1886735
+      },
+      "writtenOn": "2022-07-13T04:24:17Z",
+      "side": 1,
+      "message": "Can this be updated to `isInsertion(fdp.ConsumeBool() ? startHyph : endHyph);` to avoid repetition ?\n\nSame for `getHyphenString` below",
+      "range": {
+        "startLine": 123,
+        "startChar": 0,
+        "endLine": 124,
+        "endChar": 25
+      },
+      "revId": "9e1baac37c2a0fe438bbdf6675c65eb9906801f0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
