@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "051b1154_2b718870",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1359095
+      },
+      "writtenOn": "2022-07-21T20:31:53Z",
+      "side": 1,
+      "message": "Hi Xin,\n\nNot sure whether Raman can +2 this. Can you approve?\n\nThanks!",
+      "revId": "2074257708b5db3fcb1e556bd8927a22021d5ce1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
