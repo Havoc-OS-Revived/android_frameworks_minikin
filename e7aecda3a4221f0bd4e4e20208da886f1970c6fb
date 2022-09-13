@@ -16,6 +16,40 @@
       "message": "It will be good for Nona to take a look as the engineer who knows minikin.",
       "revId": "e7aecda3a4221f0bd4e4e20208da886f1970c6fb",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "4ab10020_5a27b9fa",
+        "filename": "fuzz/measurement_fuzzer/measurement_fuzzer.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 36,
+      "author": {
+        "id": 1880185
+      },
+      "writtenOn": "2022-09-13T21:09:22Z",
+      "side": 1,
+      "message": "this will consume all remaining bytes already, the next line actually get all default values. since all remaining  bytes are consumed.",
+      "revId": "e7aecda3a4221f0bd4e4e20208da886f1970c6fb",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "de166878_13bcefe0",
+        "filename": "fuzz/measurement_fuzzer/measurement_fuzzer.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 38,
+      "author": {
+        "id": 1880185
+      },
+      "writtenOn": "2022-09-13T21:09:22Z",
+      "side": 1,
+      "message": "I  am not sure why it passes random buffer length (count, start, advance) into the function. It is caller\u0027s responsibly to ensure buffer length are valid. It would just crash.",
+      "revId": "e7aecda3a4221f0bd4e4e20208da886f1970c6fb",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ],
   "submitRequirementResults": [
