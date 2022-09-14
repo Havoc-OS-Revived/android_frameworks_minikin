@@ -54,6 +54,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "968af598_e5a4f4de",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1880185
+      },
+      "writtenOn": "2022-09-14T04:43:52Z",
+      "side": 1,
+      "message": "\u003e No, as I mentioned before, you cannot pass any value for a function.\n\n\u003e\n\nNo I mean, you pick up a random range for buf[buf_size] already, just use the remaining for advances[advances_size], no need to do another random range for advances[advances_size]. The current implementation works, but the 2nd random range for advances buffer seems unnecessary.\n\ne.g. char buf1[8]; char buf2[100]; memcpy(buf1, buf2, 100); The above compiled, but crashed since it out-of-bound writes buf1 allocated buffer which is 8 bytes only.\n\nUsing your logic, does this mean the system api memcpy has a problem. It does not even have the buf1 buffer length as input argument for verification in memcpy api. from the beginning. And this does not mean memcpy has any problem. It is caller\u0027s responsibility to ensure buf1 has enough space to copy 100 bytes.",
+      "tag": "mailMessageId\u003d\u003cCAGtf14OHEnc2G0ZqwhB_8_njH10uUAe7qW+HC\u003d8P_D6MerGg-w@mail.gmail.com\u003e",
+      "revId": "e7aecda3a4221f0bd4e4e20208da886f1970c6fb",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "4ab10020_5a27b9fa",
