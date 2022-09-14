@@ -53,6 +53,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "9bd966d8_2307fa81",
+        "filename": "fuzz/measurement_fuzzer/measurement_fuzzer.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 36,
+      "author": {
+        "id": 1880185
+      },
+      "writtenOn": "2022-09-14T04:00:33Z",
+      "side": 1,
+      "message": "Seems the 1st ConsumeIntegralInRange actually consume a subset of remaining bytes.",
+      "parentUuid": "4ab10020_5a27b9fa",
+      "revId": "e7aecda3a4221f0bd4e4e20208da886f1970c6fb",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "de166878_13bcefe0",
