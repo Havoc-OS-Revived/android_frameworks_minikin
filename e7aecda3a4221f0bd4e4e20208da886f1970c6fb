@@ -18,6 +18,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "403997c2_c38ff051",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1946226
+      },
+      "writtenOn": "2022-09-14T03:46:11Z",
+      "side": 1,
+      "message": "Hi Keith,\n\nI am not able to respond to comments on the CL so just responding via email.\n\nComment1 :\n\n\"buf_size\" takes a random value between 0 and remaining bytes. There will be some cases where buf_size will be equal to \"remaining\" bytes but not always. It will take values in a randomized fashion.\n\nComment2:",
+      "tag": "mailMessageId\u003d\u003cCALHV\u003dG1E_R+ROsnwAE+HkZiZQeQG4__7\u003dCVo_\u003dqXvCefZpTpFQ@mail.gmail.com\u003e",
+      "revId": "e7aecda3a4221f0bd4e4e20208da886f1970c6fb",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "4ab10020_5a27b9fa",
