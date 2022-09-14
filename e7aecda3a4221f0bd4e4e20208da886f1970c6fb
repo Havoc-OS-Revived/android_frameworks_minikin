@@ -36,6 +36,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "670f11a2_652c2839",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1880185
+      },
+      "writtenOn": "2022-09-14T04:07:07Z",
+      "side": 1,
+      "message": "Comment1: Thanks for clarification, I think the 2nd ConsumeIntegralInRange is redundant , might just consume all the remaining in the 2nd buffer. Comment2: The purpose of fuzzer is to pass in random values to the function and see how it behaves. I have tried to create the inputs in a randomized fashion. Basically, all inputs that can be passed to the function without hitting syntax error. Fuzzer is a brute force search algorithm that tries to look for a set of inputs that cause a crash. No, I give an example here: Try passing memcpy with a length longer than the buffer allocated will definitely crash. And it does not mean that memcpy api has any problem. It is caller to ensure the index, length values are within buffer length.",
+      "tag": "mailMessageId\u003d\u003cCAGtf14ME9tHvRS1vDfNeQK8v0hV-+3MRtn9OCbSM4coGL36b0Q@mail.gmail.com\u003e",
+      "revId": "e7aecda3a4221f0bd4e4e20208da886f1970c6fb",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "4ab10020_5a27b9fa",
