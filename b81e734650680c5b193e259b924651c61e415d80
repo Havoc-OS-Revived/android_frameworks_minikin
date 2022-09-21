@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "30df7fef_db2bc191",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1946226
+      },
+      "writtenOn": "2022-09-21T08:38:01Z",
+      "side": 1,
+      "message": "Hi Keith and Ayushi,\n\nPlease review the changes.",
+      "revId": "b81e734650680c5b193e259b924651c61e415d80",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
