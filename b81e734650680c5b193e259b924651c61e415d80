@@ -35,6 +35,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "d43335ef_79858091",
+        "filename": "fuzz/measurement_fuzzer/measurement_fuzzer.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 42,
+      "author": {
+        "id": 1946226
+      },
+      "writtenOn": "2022-09-22T07:44:40Z",
+      "side": 1,
+      "message": "fixed it. Added a check for buf_size \u003d\u003d 0",
+      "parentUuid": "74cac215_c1b187ee",
+      "revId": "b81e734650680c5b193e259b924651c61e415d80",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "aaa8335a_cca4d30f",
@@ -48,6 +66,30 @@
       "writtenOn": "2022-09-21T17:42:52Z",
       "side": 1,
       "message": "API states that\n * @param offset the target offset to compute the index. It should be in the\n * range of [start, start + count).\n(And start+count must be \u003c buf_size\nI don\u0027t think the logic here is correctly reflected that.",
+      "range": {
+        "startLine": 44,
+        "startChar": 55,
+        "endLine": 44,
+        "endChar": 60
+      },
+      "revId": "b81e734650680c5b193e259b924651c61e415d80",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "bef7dc8d_49f8c34e",
+        "filename": "fuzz/measurement_fuzzer/measurement_fuzzer.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 44,
+      "author": {
+        "id": 1946226
+      },
+      "writtenOn": "2022-09-22T07:44:40Z",
+      "side": 1,
+      "message": "Fixed it and added a check for cases when offset \u003d\u003d start + count",
+      "parentUuid": "aaa8335a_cca4d30f",
       "range": {
         "startLine": 44,
         "startChar": 55,
