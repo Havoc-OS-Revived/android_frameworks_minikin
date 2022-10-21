@@ -286,6 +286,29 @@ uint32_t FontCollection::calcFamilyScore(uint32_t ch, uint32_t vs, FamilyVariant
     return coverageScore << 29 | localeScore << 1 | variantScore;
 }
 
+inline bool isPUA(uint32_t cp) {
+    return (0xE000 <= cp && cp <= 0xF8FF) || (0xF0000 <= cp && cp <= 0xFFFFD) ||
+           (0x100000 <= cp && cp <= 0x10FFFD);
+}
+
+inline bool isEmojiCompatFontFamily(const std::shared_ptr<FontFamily>& family) {
+    if (!family->isColorEmojiFamily()) {
+        return false;
+    }
+    if (family->getNumFonts() != 1) {
+        return false;
+    }
+    const Font* font = family->getFont(0);
+    HbBlob metaTable(font->baseFont(), MinikinFont::MakeTag('m', 'e', 't', 'a'));
+    if (!metaTable) {
+        return false;
+    }
+    // It is better to check "Emji" key availability but in practice checking "meta" table
+    // availability should be good enough for assuming this is EmojiCompat font. Actuall none
+    // of fonts installed in AOSP doesn't have "meta" tabe except for EmojiComapt font.
+    return true;
+}
+
 // Calculates a font score based on variation sequence coverage.
 // - Returns kUnsupportedFontScore if the font doesn't support the variation sequence or its base
 //   character.
@@ -308,6 +331,13 @@ uint32_t FontCollection::calcCoverageScore(uint32_t ch, uint32_t vs, uint32_t lo
         // If the first font family supports the given character or variation sequence, always use
         // it.
         return kFirstFontScore;
+    }
+
+    // Disabling PUA by EmojiCompat.
+    if (isPUA(ch) &&
+        !fontFamily->isCustomFallback() &&      // We draw PUA if the custom font provides it.
+        isEmojiCompatFontFamily(fontFamily)) {  // We don't draw PUAs in EmojiCompat font.
+        return kUnsupportedFontScore;
     }
 
     if (vs != 0 && hasVSGlyph) {
