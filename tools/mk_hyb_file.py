@@ -1,4 +1,4 @@
-#!/usr/bin/env python
+#!/usr/bin/env python3
 
 # Copyright (C) 2015 The Android Open Source Project
 #
@@ -43,7 +43,6 @@ SHARP_S_TO_CAPITAL = u'\u00df\u1e9e'
 if sys.version_info[0] >= 3:
     def unichr(x):
         return chr(x)
-
 
 # number of bits required to represent numbers up to n inclusive
 def num_bits(n):
@@ -562,6 +561,14 @@ def verify_hyb_file(hyb_fn, pat_fn, chr_fn, hyp_fn):
     if u'\u03B0' in reconstructed_chr:
       reconstructed_chr.remove(u'\u03B0')
       reconstructed_chr.append(u'\u03B0\u03B0')
+
+    if u'\u1c86' in reconstructed_chr:
+      reconstructed_chr.remove(u'\u1c86')
+      reconstructed_chr.append(u'\u1c86\u1c86')
+
+    if u'\u1c82' in reconstructed_chr:
+      reconstructed_chr.remove(u'\u1c82')
+      reconstructed_chr.append(u'\u1c82\u1c82')
 
     assert verify_file_sorted(reconstructed_chr, chr_fn), 'alphabet table not verified'
 
