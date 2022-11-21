@@ -56,9 +56,9 @@ cc_library {
         "SystemFonts.cpp",
         "WordBreaker.cpp",
     ],
-    cflags: [
-        "-Wall",
-        "-Werror",
+    defaults: ["libminikin_defaults"],
+    cppflags: [
+        "-Wthread-safety",
     ],
     sanitize: {
         misc_undefined: [
@@ -67,12 +67,6 @@ cc_library {
             "bounds",
         ],
     },
-    cppflags: [
-        "-Werror",
-        "-Wall",
-        "-Wextra",
-        "-Wthread-safety",
-    ],
     product_variables: {
         debuggable: {
             // Enable assertion on eng and userdebug build.
