@@ -59,11 +59,13 @@ static std::vector<uint16_t> generateTestText(std::mt19937* mt, int lettersInWor
     return text;
 }
 
+#define ASSERT_EXCLUSIVE_LOCK(...) __attribute__((assert_exclusive_lock(__VA_ARGS__)))
+
 static void thread_main(int tid) {
     {
         // Wait until all threads are created.
         std::unique_lock<std::mutex> lock(gMutex);
-        gCv.wait(lock, [] { return gReady; });
+        gCv.wait(lock, [] ASSERT_EXCLUSIVE_LOCK(lock) { return gReady; });
     }
 
     std::mt19937 mt(tid);
