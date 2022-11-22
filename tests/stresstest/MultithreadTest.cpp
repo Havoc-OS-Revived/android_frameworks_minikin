@@ -16,8 +16,7 @@
 
 #include "minikin/Layout.h"
 
-#include <condition_variable>
-#include <mutex>
+#include <barrier>
 #include <random>
 #include <thread>
 
@@ -38,9 +37,7 @@ constexpr int LAYOUT_COUNT_PER_COLLECTION = 500;
 constexpr int COLLECTION_COUNT_PER_THREAD = 15;
 constexpr int NUM_THREADS = 10;
 
-std::mutex gMutex;
-std::condition_variable gCv;
-bool gReady GUARDED_BY(gMutex) = false;
+std::barrier gBarrier(NUM_THREADS);
 
 static std::vector<uint16_t> generateTestText(std::mt19937* mt, int lettersInWord,
                                               int wordsInText) {
@@ -60,11 +57,7 @@ static std::vector<uint16_t> generateTestText(std::mt19937* mt, int lettersInWor
 }
 
 static void thread_main(int tid) {
-    {
-        // Wait until all threads are created.
-        std::unique_lock<std::mutex> lock(gMutex);
-        gCv.wait(lock, [] { return gReady; });
-    }
+    gBarrier.arrive_and_wait();
 
     std::mt19937 mt(tid);
 
@@ -89,15 +82,10 @@ static void thread_main(int tid) {
 TEST(MultithreadTest, ThreadSafeStressTest) {
     std::vector<std::thread> threads;
 
-    {
-        std::unique_lock<std::mutex> lock(gMutex);
-        threads.reserve(NUM_THREADS);
-        for (int i = 0; i < NUM_THREADS; ++i) {
-            threads.emplace_back(&thread_main, i);
-        }
-        gReady = true;
+    threads.reserve(NUM_THREADS);
+    for (int i = 0; i < NUM_THREADS; ++i) {
+        threads.emplace_back(&thread_main, i);
     }
-    gCv.notify_all();
 
     for (auto& thread : threads) {
         thread.join();
