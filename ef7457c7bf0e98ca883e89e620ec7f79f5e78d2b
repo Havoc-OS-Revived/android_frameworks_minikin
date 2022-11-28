@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "243b692a_ff861d14",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 3
+      },
+      "lineNbr": 11,
+      "author": {
+        "id": 1106808
+      },
+      "writtenOn": "2022-11-28T22:05:39Z",
+      "side": 1,
+      "message": "Bug: will be useful",
+      "revId": "ef7457c7bf0e98ca883e89e620ec7f79f5e78d2b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
