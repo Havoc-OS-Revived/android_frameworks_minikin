@@ -52,6 +52,24 @@
       "parentUuid": "2c0ae26d_26142d40",
       "revId": "ef7457c7bf0e98ca883e89e620ec7f79f5e78d2b",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "f508f779_743fec35",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 3
+      },
+      "lineNbr": 11,
+      "author": {
+        "id": 1869780
+      },
+      "writtenOn": "2022-11-29T17:42:31Z",
+      "side": 1,
+      "message": "A task for switching to C++20 has been created and the bug number has been mentioned in the description of this CL.",
+      "parentUuid": "64744173_623e5817",
+      "revId": "ef7457c7bf0e98ca883e89e620ec7f79f5e78d2b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
