@@ -1,0 +1,38 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c94760f8_c410902a",
+        "filename": "libs/minikin/WordBreaker.cpp",
+        "patchSetId": 7
+      },
+      "lineNbr": 85,
+      "author": {
+        "id": 1863710
+      },
+      "writtenOn": "2023-01-18T16:30:25Z",
+      "side": 1,
+      "message": "nit: There is an operator bool for unique_ptr so you can do: `if (!mUText) {`",
+      "revId": "e8b65c9a46cbbe6026e2862c9220b7316e2fb563",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "823553d7_03a6fc8d",
+        "filename": "libs/minikin/WordBreaker.cpp",
+        "patchSetId": 7
+      },
+      "lineNbr": 324,
+      "author": {
+        "id": 1863710
+      },
+      "writtenOn": "2023-01-18T16:30:25Z",
+      "side": 1,
+      "message": "This needs to be `mUText.reset()`, otherwise you\u0027re just passing ownership (and `utext_close()` is not called).",
+      "revId": "e8b65c9a46cbbe6026e2862c9220b7316e2fb563",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
