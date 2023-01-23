@@ -22,6 +22,30 @@
       },
       "revId": "05883bf666a15500918eaa6f41d6bbf3e5096b7d",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "04c28d5b_88dafb55",
+        "filename": "libs/minikin/WordBreaker.cpp",
+        "patchSetId": 9
+      },
+      "lineNbr": 87,
+      "author": {
+        "id": 1863710
+      },
+      "writtenOn": "2023-01-23T18:11:22Z",
+      "side": 1,
+      "message": "Not really, mUText was a UText before, but now it\u0027s an unique_ptr\u003cUText\u003e. Looking at this again, it may be good to initialize mUText with UTEXT_INITIALIZER in the constructor instead of nullptr so there\u0027s no need to check for null.",
+      "parentUuid": "95d436b0_9a4f55cb",
+      "range": {
+        "startLine": 85,
+        "startChar": 4,
+        "endLine": 87,
+        "endChar": 5
+      },
+      "revId": "05883bf666a15500918eaa6f41d6bbf3e5096b7d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
