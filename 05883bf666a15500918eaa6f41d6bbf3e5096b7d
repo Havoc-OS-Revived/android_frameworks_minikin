@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "95d436b0_9a4f55cb",
+        "filename": "libs/minikin/WordBreaker.cpp",
+        "patchSetId": 9
+      },
+      "lineNbr": 87,
+      "author": {
+        "id": 1062848
+      },
+      "writtenOn": "2023-01-23T18:02:25Z",
+      "side": 1,
+      "message": "Does this mean the old code has a risk of null dereference?",
+      "range": {
+        "startLine": 85,
+        "startChar": 4,
+        "endLine": 87,
+        "endChar": 5
+      },
+      "revId": "05883bf666a15500918eaa6f41d6bbf3e5096b7d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
