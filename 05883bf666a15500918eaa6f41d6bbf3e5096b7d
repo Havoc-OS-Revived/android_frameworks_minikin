@@ -46,6 +46,30 @@
       },
       "revId": "05883bf666a15500918eaa6f41d6bbf3e5096b7d",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "16bcd4bb_2f89dfcb",
+        "filename": "libs/minikin/WordBreaker.cpp",
+        "patchSetId": 9
+      },
+      "lineNbr": 87,
+      "author": {
+        "id": 1047684
+      },
+      "writtenOn": "2023-01-24T11:47:18Z",
+      "side": 1,
+      "message": "\u003e Does this mean the old code has a risk of null dereference?\n\nIIRC, I think the old code has the risk, even using `UTEXT_INITIALIZER` allocation in the previous implementation.\n\nubrk_setUText -\u003e  RuleBasedBreakIterator::setText -\u003e utext_clone -\u003e `src-\u003epFuncs-\u003eclone` -\u003e `UTEXT_INITIALIZER.pFuncs` has a null initial value.\n\nhttp://go/aocs/android/platform/superproject/+/master:external/icu/icu4c/source/common/utext.cpp;l\u003d526\n\n\u003e it may be good to initialize mUText with UTEXT_INITIALIZER in the constructor\n\nThe goal of this CL is to remove the usage of UTEXT_INITIALIZER, which is the internal data structure in the ICU. I can alternatively initialize an empty string mUText, but here a simple null check seems to do the job.",
+      "parentUuid": "04c28d5b_88dafb55",
+      "range": {
+        "startLine": 85,
+        "startChar": 4,
+        "endLine": 87,
+        "endChar": 5
+      },
+      "revId": "05883bf666a15500918eaa6f41d6bbf3e5096b7d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
