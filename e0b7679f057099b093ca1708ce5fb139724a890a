@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "e3c2738b_862bb121",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1062848
+      },
+      "writtenOn": "2024-09-06T08:34:33Z",
+      "side": 1,
+      "message": "PTAL\n\nThis is a clean cherry pick from the internal main branch.\n\nThank you.",
+      "revId": "e0b7679f057099b093ca1708ce5fb139724a890a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
